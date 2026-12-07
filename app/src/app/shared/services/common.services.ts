@@ -13,11 +13,11 @@ export class CommonServices {
   availableLangs = [{ name: 'English', value: 'en' }, { name: 'Español', value: 'es' }];
   currentLang = '';
 
-  // private readonly resourcesUrl =
-  //   'https://sergal-developer.github.io/simexam/assets/';
-
   private readonly resourcesUrl =
-    'http://localhost:4401/assets/';
+    'https://sergal-developer.github.io/simexam/assets/';
+
+  // private readonly resourcesUrl =
+  //   'http://localhost:4401/assets/';
 
 
 
