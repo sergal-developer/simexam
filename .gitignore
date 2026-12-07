@@ -76,3 +76,9 @@
 # System files
 /app/.DS_Store
 /app/Thumbs.db
+
+
+# AI
+/graphify-out
+/app/graphify-out
+/docs/graphify-out

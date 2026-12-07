@@ -1,15 +1,15 @@
 import { Component, EventEmitter, Input, OnInit, Output, ViewChild, ViewEncapsulation, } from '@angular/core';
-import { FormBuilder, FormControl, FormGroup, Validators } from '@angular/forms';
+import { FormBuilder, FormGroup, Validators } from '@angular/forms';
 import { TranslateService } from '@ngx-translate/core';
-import { icons } from 'lucide';
-import { getNewQuestionary, getQuestionaryDTO, normalizeQuestionaryDTO, QuestionaryDTO, QuestionDTO, SettingsDTO } from 'src/app/shared/data/entities/dtos';
+import { LuIcons } from 'src/app/shared/data/constants/constants';
+import { getNewQuestionary, normalizeQuestionaryDTO, QuestionaryDTO, QuestionDTO, SettingsDTO } from 'src/app/shared/data/entities/dtos';
 import { UIMainStates, UITypeStatus } from 'src/app/shared/data/entities/dtos/ui.dto';
 import { QuizType, ScreenEnum } from 'src/app/shared/data/enumerables/enumerables';
 import { Utils } from 'src/app/shared/data/utils/utils';
+import { UxUtils } from 'src/app/shared/data/utils/uxUtils';
 import { CommonServices } from 'src/app/shared/services/common.services';
 import { UiServices } from 'src/app/shared/services/ui.services';
 import { TypeGenericComponent } from '../type-generic/type-generic';
-import { UxUtils } from 'src/app/shared/data/utils/uxUtils';
 
 @Component({
   selector: 'quiz-editable',
@@ -77,22 +77,7 @@ export class QuizEditableComponent implements OnInit {
   _utils = new Utils();
   _utilsUX = new UxUtils();
 
-  luIcon = {
-    settings: icons.SlidersHorizontal,
-    language: icons.Globe,
-    user: icons.UserRound,
-    avatar: icons.SquareUserRound,
-    left: icons.ChevronLeft,
-    right: icons.ChevronRight,
-    register: icons.UserPlus,
-    back: icons.ArrowLeft,
-    save: icons.SaveAll,
-
-    answer: icons.MessageCircleReply,
-    explanation: icons.MessageSquareWarning,
-    hint: icons.Info,
-    time: icons.Timer,
-  }
+  public luIcon = LuIcons;
 
   uxView = '-view-1';
   headerActive = true;
@@ -267,10 +252,10 @@ export class QuizEditableComponent implements OnInit {
   updateValue(evt) {
     const { title, type } = this.formDescription.value;
 
-    let _defaultTitle = this.getDefaultQuestionaryTitle(this.translateLabels.quiz_default);
+    //let _defaultTitle = this.getDefaultQuestionaryTitle(this.translateLabels.quiz_default);
 
     // Set title 
-    this.questionary.title = title ? title.trim() : _defaultTitle;
+    // this.questionary.title = title ? title.trim() : _defaultTitle;
     this.formDescription.get('title').setValue(this.questionary.title);
 
     // update type
@@ -281,11 +266,11 @@ export class QuizEditableComponent implements OnInit {
       // reset structure of questionary
       // this.typeGenericComponent.resetQuestionary();
 
-      if (title && title.trim() == _defaultTitle) {
-        const newTitle = this.getDefaultQuestionaryTitle(this.translateLabels.quiz_default);
-        this.formDescription.get('title').setValue(newTitle);
-        this.questionary.title = newTitle;
-      }
+      // if (title && title.trim() == _defaultTitle) {
+      // const newTitle = this.getDefaultQuestionaryTitle(this.translateLabels.quiz_default);
+      // this.formDescription.get('title').setValue(newTitle);
+      // this.questionary.title = newTitle;
+      // }
     }
   }
 

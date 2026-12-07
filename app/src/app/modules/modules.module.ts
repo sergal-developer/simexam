@@ -31,6 +31,7 @@ import { TypeGameAttentionComponent } from './components/type-game-attention/typ
 import { TypeGameLanguageComponent } from './components/type-game-language/type-game-language.component';
 import { TypeGameMemoryComponent } from './components/type-game-memory/type-game-memory.component';
 import { TypeGameMentalComponent } from './components/type-game-mental-math/type-game-mental.component';
+import { MainboardComponent } from './components/mainboard/mainboard.component';
 
 @NgModule({
   imports: [
@@ -50,6 +51,7 @@ import { TypeGameMentalComponent } from './components/type-game-mental-math/type
   declarations: [
     ModuleComponent,
     DashboardComponent,
+    MainboardComponent,
     HeaderComponent,
     NavbarComponent,
     QuizViewComponent,
@@ -75,6 +77,7 @@ import { TypeGameMentalComponent } from './components/type-game-mental-math/type
   exports: [
     ModuleComponent,
     DashboardComponent,
+    MainboardComponent,
     HeaderComponent,
     NavbarComponent,
     QuizViewComponent,

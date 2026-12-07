@@ -51,18 +51,27 @@ async function getJsonMetadata(filePath) {
     if (!content.trim()) {
       return {
         tags: [],
-        questionsCount: 0
+        questionsCount: 0,
+        levels: 0,
+        version: '',
+        title: '',
       }
     }
 
-    const json = JSON.parse(content)
-
-    return {
+    const json = JSON.parse(content);
+    const stats = {
       tags: Array.isArray(json.tags) ? json.tags : [],
       questionsCount: Array.isArray(json.questions)
         ? json.questions.length
-        : 0
-    }
+        : 0,
+      levels: 1,
+      version: json.version,
+      title: json.title,
+    };
+    stats.levels = stats.questionsCount != 0 ? Math.ceil(stats.questionsCount / 10) : 0;
+
+    return stats;
+
   } catch (error) {
     console.warn(
       `[manifest] No se pudo leer el JSON: ${filePath}`,
@@ -71,7 +80,10 @@ async function getJsonMetadata(filePath) {
 
     return {
       tags: [],
-      questionsCount: 0
+      questionsCount: 0,
+      levels: 0,
+      version: '',
+      title: '',
     }
   }
 }
@@ -112,15 +124,25 @@ async function walk(dir) {
       type,
       url: toUrl(posixPath),
       size: info.size,
-      modified: formatDate(info.mtime)
+      _modified: formatDate(info.mtime),
+      modified: info.ctimeMs,
+      installed: false,
+      version: '',
+      title: '',
+      levels: 0,
+      tags: [],
+      questionsCount: 0
     }
 
     // Extraer información adicional de los JSON.
     if (entry.name.toLowerCase().endsWith('.json')) {
       const metadata = await getJsonMetadata(full)
 
-      fileData.tags = metadata.tags
-      fileData.questionsCount = metadata.questionsCount
+      fileData.tags = metadata.tags;
+      fileData.questionsCount = metadata.questionsCount;
+      fileData.levels = metadata.levels;
+      fileData.version = metadata.version;
+      fileData.title = metadata.title;
     }
 
     // Determinar si el archivo está vacío.

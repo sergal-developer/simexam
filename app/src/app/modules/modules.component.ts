@@ -1,15 +1,14 @@
-import { AfterViewInit, Component, HostListener, OnInit, QueryList, ViewChildren, ViewEncapsulation } from '@angular/core';
+import { AfterViewInit, Component, HostListener, OnInit, ViewEncapsulation } from '@angular/core';
 import { ActivatedRoute, NavigationEnd, Router } from '@angular/router';
 import { TranslateService } from '@ngx-translate/core';
-import { IconNode, icons } from 'lucide';
 import { ScreenEnum } from 'src/app/shared/data/enumerables/enumerables';
-import { MorphIconComponent } from '../shared/components/morph-icon/morph-icon.component';
+import { LuIcons } from '../shared/data/constants/constants';
 import { PermissionsDTO, SettingsDTO, ThemeDTO } from '../shared/data/entities/dtos';
+import { UxUtils } from '../shared/data/utils/uxUtils';
 import { CommonServices } from '../shared/services/common.services';
 import { DatabaseService } from '../shared/services/database/sql.database.service';
-import { UiServices } from '../shared/services/ui.services';
 import { AppStateStore } from '../shared/services/global.store.service';
-import { UxUtils } from '../shared/data/utils/uxUtils';
+import { UiServices } from '../shared/services/ui.services';
 
 @Component({
   selector: 'modules',
@@ -31,9 +30,7 @@ export class ModuleComponent implements OnInit, AfterViewInit {
   screenwidth = 0;
   screenheight = 0;
 
-  luIcon = {
-    badge: icons.Badge
-  }
+  public luIcon = LuIcons;
   uxUtils = new UxUtils();
   loadingGlobalData = false;
 

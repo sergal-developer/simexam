@@ -1,7 +1,7 @@
 import { Component, EventEmitter, OnInit, Output, ViewEncapsulation, } from '@angular/core';
 import { FormControl, FormGroup, Validators } from '@angular/forms';
 import { TranslateService } from '@ngx-translate/core';
-import { icons } from 'lucide';
+import { LuIcons } from 'src/app/shared/data/constants/constants';
 import { PermissionsDTO, SettingsDTO, ThemeDTO, ThemePropertiesDTO, UserDTO } from 'src/app/shared/data/entities/dtos';
 import { UxUtils } from 'src/app/shared/data/utils/uxUtils';
 import { CommonServices } from 'src/app/shared/services/common.services';
@@ -37,47 +37,7 @@ export class SettingsComponent implements OnInit {
 
   updating = false;
 
-  luIcon = {
-    empty: icons.Ghost,
-    new: icons.CirclePlus,
-    search: icons.Search,
-    chevronRight: icons.ChevronRight,
-    add: icons.CirclePlus,
-    settings: icons.Settings,
-    attempts: icons.ChevronRight,
-    open: icons.SquareArrowOutUpRight,
-    review: icons.ListChecks,
-    resolve: icons.ArrowRightFromLine,
-
-    back: icons.ArrowLeft,
-    actions: icons.EllipsisVertical,
-    asterisk: icons.Asterisk,
-    help: icons.MessageCircleQuestionMark,
-    delete: icons.Trash,
-    edit: icons.PencilRuler,
-    clone: icons.Copy,
-
-    trivia: icons.ListTodo,
-    simple: icons.PlayingCards,
-    trueFalse: icons.Drama,
-    popularity: icons.Vote,
-    mathQuest: icons.Brain,
-    reading: icons.BookOpenText,
-
-    gradeFailed: icons.CircleX,
-    gradeBarely: icons.CircleDashedCheck,
-    gradePassed: icons.CircleCheckBig,
-    gradePerfect: icons.Sparkles,
-
-    theme: icons.Palette,
-    themeLight: icons.Sun,
-    themeDark: icons.Moon,
-
-    language: icons.Globe,
-
-    propInactive: icons.ToggleLeft,
-    propActive: icons.ToggleRight,
-  }
+  public luIcon = LuIcons;
 
   listAvatarAnimation = '';
   defaultAvatars = [

@@ -1,8 +1,9 @@
 {
-    "title": "Matemáticas: Aritmética para Secundaria",
+    "version": "20261201.01",
+    "title": "Matemáticas: Aritmética",
     "time": 0,
     "tags": [
-        "español",
+        "Matemáticas",
         "prueba"
     ],
     "questionsCount": 50,

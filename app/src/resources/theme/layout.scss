@@ -69,6 +69,15 @@ $arrange-justifications: (
             position: relative;
         }
 
+        &position-bottom {
+            bottom: 20px;
+            padding: 0 var(--space-def) !important;
+        }
+
+        &position-absolute {
+            position: absolute;
+        }
+
         &overflow-hidden {
             overflow: hidden;
         }
@@ -789,6 +798,12 @@ $badge-states: (
         height: 40px;
         font-family: var(--font-dmsans);
     }
+
+    &.small {
+        padding: var(--space-joined);
+        font-size: 100%;
+        height: 25px;
+    }
 }
 
 .glass {
@@ -887,14 +902,65 @@ $badge-states: (
 
         &-text {
             display: none;
+            font-weight: 600;
         }
 
         &.active,
         &:focus {
             color: var(--primary);
 
-            &-text {
+            .element-text {
                 display: inline-block;
+            }
+        }
+
+        &:disabled,
+        &.disabled,
+        &[disabled] {
+            opacity: 0.5;
+        }
+    }
+
+    &.--menu-style {
+        padding: 7px;
+        border-radius: 20px;
+
+        .element {
+            padding: var(--space-def) 0;
+            border-radius: 20px;
+            background: #ffffff00;
+            color: #000000;
+            transition-property: padding, background, color;
+            transition-duration: 200ms;
+
+            &:first-child,
+            &:last-child,
+            &:only-child {
+                justify-content: center;
+            }
+
+            lu-icon {
+                svg {
+                    width: 30px;
+                    height: 30px;
+                    transition-property: width, height, transform;
+                    transition-duration: 400ms;
+                    transform: rotate3d(0, 1, 0, 0deg);
+                }
+            }
+
+            &.active {
+                padding: var(--space-def) 12px;
+                background: #000000;
+                color: #ffffff;
+
+                lu-icon {
+                    svg {
+                        width: 24px;
+                        height: 24px;
+                        transform: rotate3d(0, 1, 0, 180deg);
+                    }
+                }
             }
         }
     }

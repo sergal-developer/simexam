@@ -98,6 +98,11 @@ p {
     gap: var(--space-joined);
 }
 
+hr {
+    border: 1px solid gray;
+    width: 100%;
+}
+
 form,
 .form {
     display: flex;

@@ -41,4 +41,20 @@ export class Utils {
         const _num = Number(value);
         return Number.isFinite(_num) ? _num : 0;
     }
+
+    groupBy(list, field, groupName = 'groupName') {
+        const groups = new Map();
+        list.forEach(item => {
+            const key = item[field];
+
+            if (!groups.has(key)) {
+                const groupObject = { content: [] };
+                groupObject[groupName] = key;
+                groups.set(key, groupObject);
+            }
+
+            groups.get(key).content.push(item);
+        });
+        return Array.from(groups.values());
+    }
 }

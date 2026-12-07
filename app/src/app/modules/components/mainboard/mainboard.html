@@ -1,0 +1,366 @@
+<div class="arrange --full-screen">
+    <div class="arrange --full-screen --gap-0">
+
+        <!-- MODULE HEADER -->
+        <div class="arrange --width-screen --padding-group --padding-bottom-0 --height-10-vh">
+            <div class="arrange --row-nowrap --align-center --justify-start --width-100">
+                <ng-container *ngIf="uxView != '-view-3'">
+                    <div class="-title -title-size-210">{{ uxContentCurrent.title }}</div>
+                    <div class="arrange --margin-left-auto -svg -svg-size-20" (click)="showSearch()">
+                        <lu-icon [icon]="luIcon.search"></lu-icon>
+                    </div>
+                </ng-container>
+
+                <ng-container *ngIf="currentQuestionnaire && uxView == '-view-3'">
+                    <div class="-svg -svg-size-25" (click)="returnMain()">
+                        <lu-icon [icon]="luIcon.back"></lu-icon>
+                    </div>
+                    <div class="-title -title-size-160 -title-bold">{{ currentQuestionnaire.title }}</div>
+                    <div class="arrange --margin-left-auto -svg -svg-size-25" (click)="showActions()">
+                        <lu-icon [icon]="luIcon.actions"></lu-icon>
+                    </div>
+                </ng-container>
+            </div>
+        </div>
+
+        <!-- MAIN SCREEN SLIDER -->
+        <div id="quiz-list-screen-slider"
+            class="arrange --justify-left --align-start --padding-top-0 --padding-bottom-0 --height-90-vh screen-slider">
+            <div class="screen-slider-container -count-5 {{ uxView }}">
+
+                <!-- SCREEN ACTIVITY -->
+                <div class="screen-slider-view">
+                    <ng-container *ngIf="uxView == '-view-1'">
+                        <div
+                            class="arrange --column --justify-between --padding-group --padding-top-0 --padding-bottom-120">
+                            <!-- <div class="exam-section centred"> -->
+                            <div class="arrange --column --gap-linked">
+                                <ng-container *ngFor="let data of listQuestionnaire">
+                                    <div class="quiz-card _{{data.type}} list-reveal-initial {{ listRevealAnimation }}">
+                                        <div class="qc-icon">
+                                            <lu-icon [icon]="luIcon.mathQuest"
+                                                *ngIf="data.type == 'math-quest'"></lu-icon>
+                                            <lu-icon [icon]="luIcon.popularity"
+                                                *ngIf="data.type == 'popularity'"></lu-icon>
+                                            <lu-icon [icon]="luIcon.reading" *ngIf="data.type == 'reading'"></lu-icon>
+                                            <lu-icon [icon]="luIcon.simple" *ngIf="data.type == 'simple'"></lu-icon>
+                                            <lu-icon [icon]="luIcon.trivia" *ngIf="data.type == 'trivia'"></lu-icon>
+                                            <lu-icon [icon]="luIcon.trueFalse"
+                                                *ngIf="data.type == 'true-false'"></lu-icon>
+                                        </div>
+                                        <div class="qc-description" (click)="showDetailsQuiz(data)">
+                                            <div class="qc-title">{{ data.title }}</div>
+                                            <div class="_accent color">
+                                                {{ data._updatedDate }}
+                                            </div>
+                                        </div>
+                                        <div class="qc-action _accent color clickable" (click)="showDetailsQuiz(data)">
+                                            <lu-icon [icon]="luIcon.open"></lu-icon>
+                                        </div>
+                                    </div>
+                                </ng-container>
+
+                            </div>
+                            <!-- </div> -->
+                        </div>
+                    </ng-container>
+                </div>
+
+                <!-- SCREEN CATALOG -->
+                <div class="screen-slider-view">
+                    <ng-container *ngIf="uxView == '-view-2'">
+                        <div
+                            class="arrange --column --justify-between --padding-group --padding-top-0 --padding-bottom-120">
+
+                            <div class="arrange --column --gap-linked">
+                                <ng-container *ngFor="let catalog of listCatalogs">
+
+                                    <div class="arrange --row --gap-linked --align-center">
+                                        <div class="-title -title-size-180">{{ catalog.category }}</div>
+                                        <div class="-title -title-size-100"><b>({{ catalog.content.length }})</b></div>
+                                    </div>
+
+                                    <ng-container *ngFor="let data of catalog.content">
+                                        <div class="quiz-card _{{data.type}} list-reveal-initial {{ listRevealAnimation }}"
+                                            (click)="actionCard(data)">
+                                            <div class="qc-icon">
+                                                <lu-icon [icon]="luIcon.mathQuest"
+                                                    *ngIf="data.type == 'math-quest'"></lu-icon>
+                                                <lu-icon [icon]="luIcon.popularity"
+                                                    *ngIf="data.type == 'popularity'"></lu-icon>
+                                                <lu-icon [icon]="luIcon.reading"
+                                                    *ngIf="data.type == 'reading'"></lu-icon>
+                                                <lu-icon [icon]="luIcon.simple" *ngIf="data.type == 'simple'"></lu-icon>
+                                                <lu-icon [icon]="luIcon.trivia" *ngIf="data.type == 'trivia'"></lu-icon>
+                                                <lu-icon [icon]="luIcon.trueFalse"
+                                                    *ngIf="data.type == 'true-false'"></lu-icon>
+                                            </div>
+
+                                            <div class="qc-description">
+                                                <div class="-title -title-size-140">
+                                                    {{ data.title }}
+                                                </div>
+                                                <div class="arrange --row --gap-linked --align-center">
+                                                    <div class="_accent color">
+                                                        {{ 'Levels' }}:
+                                                    </div>
+
+                                                    <div class="badge inverted common small">
+                                                        {{ data.levels }}</div>
+
+                                                    <div class="_accent color">
+                                                        {{ 'Questions' }}:
+                                                    </div>
+                                                    <div class="badge inverted common small">
+                                                        {{ data.questionsCount }}</div>
+                                                </div>
+                                                <div class="arrange --row --gap-joined --align-center">
+                                                    <div class="_accent color">
+                                                        {{ 'Tags' }}:
+                                                    </div>
+                                                    <div class="badge inverted small" *ngFor="let tag of data.tags">
+                                                        {{ tag }}</div>
+                                                </div>
+                                                <div class="arrange --row --gap-joined --align-center">
+                                                    <div class="_accent color">
+                                                        {{ 'Version' }}:
+                                                    </div>
+                                                    <b class="_accent color">
+                                                        {{ data.version }}</b>
+                                                </div>
+                                            </div>
+                                            <div class="qc-action _accent color clickable"
+                                                (click)="getExternalFile(data)" *ngIf="!data.installed && !data.update">
+                                                <lu-icon [icon]="luIcon.installedFile"></lu-icon>
+                                            </div>
+                                            <div class="qc-action _accent color clickable"
+                                                (click)="getExternalFile(data, true)"
+                                                *ngIf="data.installed && data.update">
+                                                <lu-icon [icon]="luIcon.updateAvailable"></lu-icon>
+                                            </div>
+                                            <div class="qc-action _accent color clickable"
+                                                *ngIf="data.installed && !data.update"
+                                                (click)="showDetailsQuiz(data.questionary)">
+                                                <lu-icon [icon]="luIcon.open"></lu-icon>
+                                            </div>
+                                        </div>
+                                    </ng-container>
+
+                                    <hr>
+                                </ng-container>
+
+                            </div>
+                            <!-- </div> -->
+                        </div>
+                    </ng-container>
+                </div>
+
+                <!-- SCREEN QUIZ-DETAILS -->
+                <div class="screen-slider-view">
+                    <ng-container *ngIf="currentQuestionnaire && uxView == '-view-3'">
+                        <div
+                            class="arrange --column --justify-between --padding-group --padding-top-0 --padding-bottom-0">
+
+
+                            <div class="arrange --column --padding-top-10 ">
+                                <div class="arrange --width-100">
+                                    <div class="arrange --row-nowrap --align-center">
+                                        <lu-icon [icon]="luIcon.martQuest"
+                                            *ngIf="currentQuestionnaire.type == 'math-quest'"></lu-icon>
+                                        <lu-icon [icon]="luIcon.popularity"
+                                            *ngIf="currentQuestionnaire.type == 'popularity'"></lu-icon>
+                                        <lu-icon [icon]="luIcon.reading"
+                                            *ngIf="currentQuestionnaire.type == 'reading'"></lu-icon>
+                                        <lu-icon [icon]="luIcon.simple"
+                                            *ngIf="currentQuestionnaire.type == 'simple'"></lu-icon>
+                                        <lu-icon [icon]="luIcon.trivia"
+                                            *ngIf="currentQuestionnaire.type == 'trivia'"></lu-icon>
+                                        <lu-icon [icon]="luIcon.trueFalse"
+                                            *ngIf="currentQuestionnaire.type == 'true-false'"></lu-icon>
+
+                                        <div class="-title -title-size-160">{{ 'evaluations' | translate }}</div>
+                                    </div>
+
+                                    <ng-container *ngIf="listAttempts.length">
+                                        <button class="link uppercase" (click)="resetAttempts(currentQuestionnaire)">
+                                            <div class="inner _secondary color">
+                                                {{ 'action_reset' | translate }}
+                                                <span class="material-icons">replay</span>
+                                            </div>
+                                        </button>
+                                    </ng-container>
+                                </div>
+
+                                <div class="arrange --row-nowrap --align-center collection-actions"
+                                    [ngClass]="{'list-reveal --reveal-left': actionsAttempts }" *ngIf="actionsAttempts">
+                                    <ng-container *ngIf="permissions.duplicate">
+                                        <button class="small" (click)="duplicateQuiz(currentQuestionnaire)">
+                                            {{ 'permission_duplicate' | translate }}
+                                            <lu-icon [icon]="luIcon.clone"></lu-icon>
+                                        </button>
+                                    </ng-container>
+                                    <ng-container *ngIf="permissions.edit">
+                                        <button class="small" (click)="editQuiz(currentQuestionnaire)">
+                                            {{ 'action_edit' | translate }}
+                                            <lu-icon [icon]="luIcon.edit"></lu-icon>
+                                        </button>
+                                    </ng-container>
+                                    <ng-container *ngIf="permissions.delete">
+                                        <button class="small" (click)="deleteQuiz(currentQuestionnaire)">
+                                            {{ 'action_delete' | translate }}
+                                            <lu-icon [icon]="luIcon.delete"></lu-icon>
+                                        </button>
+                                    </ng-container>
+                                </div>
+
+                                <div
+                                    class="arrange --row-nowrap --width-100 --padding-direct --padding-left-0 --padding-right-0">
+                                    <lu-icon class="-svg -svg-size-30" [icon]="luIcon.help"></lu-icon>
+                                    <div>{{ 'help_attempt' | translate }}</div>
+                                </div>
+
+                                <div class="item arrange paddings-top-down">
+                                    <button class="small" (click)="createattempt()">
+                                        <div *ngIf="listAttempts.length">
+                                            {{ 'start_attempt' | translate}}
+                                            {{ 'new_attempt_text' | translate }}
+                                        </div>
+                                        <div *ngIf="!listAttempts.length">
+                                            {{ 'start_attempt' | translate }}
+                                            {{ 'empty_attempt_text' | translate }}
+                                        </div>
+                                        <lu-icon [icon]="luIcon.chevronRight"></lu-icon>
+                                    </button>
+                                </div>
+
+                                <div class="arrange">
+                                    <ng-container *ngIf="listAttempts.length">
+                                        <div class="arrange --column --width-100">
+                                            <div class="quiz-card arrange --width-100 _grade {{ attempt._grade }} list-reveal --reveal-top"
+                                                *ngFor="let attempt of listAttempts; let i = index">
+                                                <div class="qc-icon">
+                                                    <lu-icon [icon]="luIcon.asterisk"></lu-icon>
+                                                    <!-- 
+                                                    <lu-icon [icon]="luIcon.asterisk"
+                                                        *ngIf="attempt.state != 'completed'"></lu-icon>
+                                                    <morph-i [icon]="luIcon.asterisk" [altIcon]="luIcon.gradeFailed"
+                                                        [changeAtSeconds]="2"
+                                                        *ngIf="attempt._grade == 'failed'"></morph-i>
+                                                    <morph-i [icon]="luIcon.asterisk" [altIcon]="luIcon.gradeBarely"
+                                                        [changeAtSeconds]="2"
+                                                        *ngIf="attempt._grade == 'barely_passed'"></morph-i>
+                                                    <morph-i [icon]="luIcon.asterisk" [altIcon]="luIcon.gradePassed"
+                                                        [changeAtSeconds]="2"
+                                                        *ngIf="attempt._grade == 'passed'"></morph-i>
+                                                    <morph-i [icon]="luIcon.asterisk" [altIcon]="luIcon.gradePerfect"
+                                                        [changeAtSeconds]="2"
+                                                        *ngIf="attempt._grade == 'perfect'"></morph-i> -->
+                                                </div>
+
+                                                <div class="qc-description">
+                                                    <!-- <div class="_title">{{ attempt.title }}</div> -->
+                                                    <div class="qc--title -title-size-120 -title-bold">
+                                                        <div>{{ 'attempt' | translate }} <b>{{ i + 1 }}</b>
+                                                        </div>
+                                                    </div>
+                                                    <div class="-text -text-size-80">
+                                                        <span class="_accent color">{{ attempt._updatedDate
+                                                            }}</span>
+                                                    </div>
+                                                </div>
+
+                                                <div class="qc-action arrange columns">
+                                                    <div class="badge"
+                                                        [ngClass]="{'success': attempt.state == 'completed'}">
+                                                        {{ attempt.state }}
+                                                        <div *ngIf="attempt.state == 'progress'">{{
+                                                            attempt._progress }}
+                                                        </div>
+                                                    </div>
+                                                </div>
+
+                                                <div class="qc-action">
+
+                                                    <button class="small link uppercase"
+                                                        (click)="goToReviewAttempt(attempt)"
+                                                        *ngIf="attempt.state != 'completed'">
+                                                        <div class="inner">
+                                                            <!-- <span>{{ 'review_attempt' | translate }}</span> -->
+                                                            <lu-icon [icon]="luIcon.resolve"></lu-icon>
+                                                        </div>
+                                                    </button>
+                                                    <button class="small link uppercase"
+                                                        (click)="goToCompleteAttempt(attempt)"
+                                                        *ngIf="attempt.state == 'completed'">
+                                                        <div class="inner">
+                                                            <lu-icon [icon]="luIcon.review"></lu-icon>
+                                                            <!-- <span>{{ 'complete_attempt_review' | translate }}</span> -->
+                                                        </div>
+                                                    </button>
+
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </ng-container>
+
+                                </div>
+
+                            </div>
+                        </div>
+                    </ng-container>
+                </div>
+
+                <!-- SCREEN STATS -->
+                <div class="screen-slider-view">
+                    <ng-container *ngIf="uxView == '-view-4'">
+                        <div
+                            class="arrange --column --justify-between --padding-group --padding-top-0 --padding-bottom-0">
+                            <div class="arrange --column --padding-top-10 ">
+                                <div class="arrange --width-100">
+
+                                </div>
+
+                                <h2>Estadisticas</h2>
+
+                            </div>
+                        </div>
+                    </ng-container>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- MODULE FOOTER  -->
+        <div class="arrange --position-absolute --position-bottom --width-screen --padding-group --align-center">
+
+            <div class="joined-elements --menu-style card" *ngIf="profile">
+
+                <div class="element" [ngClass]="{'active': uxView == '-view-1' }" (click)="viewActivity()">
+                    <lu-icon [icon]="luIcon.activity"></lu-icon>
+                    <div class="element-text">{{ 'Activity' }}</div>
+                </div>
+
+                <div class="element" [ngClass]="{'active': uxView == '-view-3', 'disabled': uxView != '-view-3' }"
+                    [disabled]="uxView != '-view-3'">
+                    <lu-icon [icon]="luIcon.levels"></lu-icon>
+                    <div class="element-text">{{ 'Details' }}</div>
+                </div>
+
+                <div class="element" [ngClass]="{'active': uxView == '-view-2' }" (click)="viewCatalog()">
+                    <lu-icon [icon]="luIcon.games"></lu-icon>
+                    <div class="element-text">{{ 'Catalog' }}</div>
+                </div>
+
+                <div class="element" [ngClass]="{'active': uxView == '-view-4' }" (click)="viewStats()">
+                    <lu-icon [icon]="luIcon.stats"></lu-icon>
+                    <div class="element-text">{{ 'Stats' }}</div>
+                </div>
+
+                <div class="element" (click)="gotoSettings()">
+                    <!-- <div class="element-text">{{ 'header_settings' | translate }}</div> -->
+                    <lu-icon [icon]="luIcon.settings"></lu-icon>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

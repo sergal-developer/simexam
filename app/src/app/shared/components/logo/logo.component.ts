@@ -1,8 +1,8 @@
-import { AfterViewInit, Component, EventEmitter, Input, OnInit, Output, QueryList, ViewChildren, ViewEncapsulation } from '@angular/core';
+import { AfterViewInit, Component, EventEmitter, Output, QueryList, ViewChildren, ViewEncapsulation } from '@angular/core';
 import { IconNode, icons } from "lucide";
-import { MorphIconComponent } from '../morph-icon/morph-icon.component';
-import { svgToIcon } from 'morphicons/adapters';
+import { LuIcons } from '../../data/constants/constants';
 import { UxUtils } from '../../data/utils/uxUtils';
+import { MorphIconComponent } from '../morph-icon/morph-icon.component';
 
 @Component({
     selector: 'logo',
@@ -36,9 +36,7 @@ export class LogoComponent implements AfterViewInit {
     logoState = 'hidden';
     elementLogo;
     uxUtils = new UxUtils();
-    luIcon = {
-        logo: icons.GraduationCap,
-    }
+    public luIcon = LuIcons;
     //#endregion PROPERTIES
 
     constructor() {

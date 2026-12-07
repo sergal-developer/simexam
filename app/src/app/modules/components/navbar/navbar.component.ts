@@ -1,5 +1,5 @@
 import { Component, EventEmitter, Input, OnInit, Output, ViewEncapsulation, } from '@angular/core';
-import { icons } from 'lucide';
+import { LuIcons } from 'src/app/shared/data/constants/constants';
 import { UserDTO } from 'src/app/shared/data/entities/dtos';
 import { ScreenEnum } from 'src/app/shared/data/enumerables/enumerables';
 import { CommonServices } from 'src/app/shared/services/common.services';
@@ -30,14 +30,7 @@ export class NavbarComponent implements OnInit {
     avatarBody: null,
   };
 
-  luIcon = {
-    language: icons.Globe,
-    empty: icons.SquareDashedKanban,
-    avatar: icons.SquareUserRound,
-    return: icons.ChevronLeft,
-    add: icons.CirclePlus,
-    settings: icons.Settings
-  }
+  public luIcon = LuIcons;
 
   constructor(private commonServices: CommonServices) { }
 
@@ -69,7 +62,7 @@ export class NavbarComponent implements OnInit {
   }
 
   valueChange(event, value) {
-        this.onAction.emit({ event: event, value: value });
+    this.onAction.emit({ event: event, value: value });
   }
 
 

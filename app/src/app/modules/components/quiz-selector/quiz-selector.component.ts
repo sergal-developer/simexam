@@ -1,7 +1,7 @@
 import { AfterViewInit, Component, EventEmitter, OnInit, Output, ViewEncapsulation, } from '@angular/core';
 import { TranslateService } from '@ngx-translate/core';
-import { icons } from "lucide";
-import { normalizeQuestionaryDTO, QuestionnaireFile, QuestionDTO, QuestionaryDTO, SettingsDTO } from 'src/app/shared/data/entities/dtos';
+import { LuIcons } from 'src/app/shared/data/constants/constants';
+import { normalizeQuestionaryDTO, QuestionaryDTO, QuestionDTO, SettingsDTO, TemplateFileDTO } from 'src/app/shared/data/entities/dtos';
 import { QuizType } from 'src/app/shared/data/enumerables/enumerables';
 import { Utils } from 'src/app/shared/data/utils/utils';
 import { UxUtils } from 'src/app/shared/data/utils/uxUtils';
@@ -55,24 +55,7 @@ export class QuizSelectorComponent implements OnInit, AfterViewInit {
   _helper = new Utils();
   uxUtils = new UxUtils();
 
-  luIcon = {
-    back: icons.ArrowLeft,
-    summary: icons.Summary,
-
-    trivia: icons.ListTodo,
-    simple: icons.PlayingCards,
-    trueFalse: icons.Drama,
-    popularity: icons.Vote,
-    mathQuest: icons.Brain,
-    reading: icons.BookOpenText,
-
-    download: icons.ArrowDownToLine,
-    left: icons.ChevronLeft,
-    save: icons.SaveAll,
-    random: icons.Dices,
-    battle: icons.Swords,
-    directions: icons.GamepadDirectional,
-  }
+  public luIcon = LuIcons;
 
   titleQuizSelection: string = 'Nuevo';
   listFilesAvailable: Array<any> = [];
@@ -160,7 +143,7 @@ export class QuizSelectorComponent implements OnInit, AfterViewInit {
     });
   }
 
-  async importTemplateFile(file: QuestionnaireFile, template: QuestionaryDTO) {
+  async importTemplateFile(file: TemplateFileDTO, template: QuestionaryDTO) {
     this.uiServices.closeNotification();
 
     template.type = QuizType[file.type];

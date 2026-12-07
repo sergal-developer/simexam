@@ -1,5 +1,5 @@
 import { Component, EventEmitter, Input, OnInit, Output, ViewEncapsulation, } from '@angular/core';
-import { icons } from 'lucide';
+import { LuIcons } from 'src/app/shared/data/constants/constants';
 import { AnswerDTO, AttemptDTO, normalizeAttemptDTO, QuestionDTO } from 'src/app/shared/data/entities/dtos';
 import { UIMainStates, UITypeStatus } from 'src/app/shared/data/entities/dtos/ui.dto';
 import { AttemptState, GradeState } from 'src/app/shared/data/enumerables/enumerables';
@@ -31,24 +31,7 @@ export class TypePopularityComponent implements OnInit {
   calculatedQuiz = false;
   statusScore: string = null;
 
-  luIcon = {
-    language: icons.Globe,
-    user: icons.UserRound,
-    avatar: icons.SquareUserRound,
-    left: icons.ChevronLeft,
-    right: icons.ChevronRight,
-    register: icons.UserPlus,
-    back: icons.ArrowLeft,
-    save: icons.SaveAll,
-
-
-    perfect: icons.BadgeCheck,
-
-    unselected: icons.CircleDashed,
-    selected: icons.CircleDot,
-    correct: icons.CircleCheck,
-    incorrect: icons.CircleX,
-  };
+  public luIcon = LuIcons;
 
   _utilsUX = new UxUtils();
   _utils = new Utils();

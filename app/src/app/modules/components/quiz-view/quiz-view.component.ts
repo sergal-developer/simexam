@@ -1,6 +1,6 @@
 import { Component, EventEmitter, Input, OnInit, Output, ViewEncapsulation, } from '@angular/core';
-import { icons } from 'lucide';
-import { AttemptDTO, normalizeAttemptDTO, QuestionaryDTO } from 'src/app/shared/data/entities/dtos';
+import { LuIcons } from 'src/app/shared/data/constants/constants';
+import { AttemptDTO } from 'src/app/shared/data/entities/dtos';
 import { UIMainStates, UITypeStatus } from 'src/app/shared/data/entities/dtos/ui.dto';
 import { AttemptState, ScreenEnum } from 'src/app/shared/data/enumerables/enumerables';
 import { CommonServices } from 'src/app/shared/services/common.services';
@@ -33,9 +33,7 @@ export class QuizViewComponent implements OnInit {
   isAttemptCompleted = false;
   isAttemptReview = false;
 
-  luIcon = {
-    back: icons.ArrowLeft,
-  }
+  public luIcon = LuIcons;
   //#endregion INTERNAL
 
   //#region LIFECYCLE

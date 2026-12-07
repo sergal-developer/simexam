@@ -5,15 +5,24 @@ import { TransformData } from '../../utils/transformData';
 const transform = new TransformData();
 
 //#region INTERFACES
-export interface QuestionnaireFile {
+export interface TemplateFileDTO {
   name: string,
+  title: string,
   path: string,
   type: string,
   url: string,
   size: number,
   modified: string,
+  tags: string[],
+  questionsCount: number,
+  levels: number,
   isEmpty: boolean,
-  _name?: string
+  _name: string,
+  installed: boolean,
+  update: boolean,
+  version: string,
+  questionaryId?: number;
+  questionary?: QuestionaryDTO;
 }
 
 export interface QuestionaryDTO {
@@ -24,6 +33,8 @@ export interface QuestionaryDTO {
   type: QuizType;
   creationDate?: number;
   updatedDate?: number;
+  version: string;
+  file: string;
 
   // GENERATED
   questionsCount?: number;
@@ -156,6 +167,7 @@ export function getQuestionaryDTO(title: string, type: string): QuestionaryDTO {
     questions: [],
     _creationDate: '',
     _updatedDate: '',
+    version: setVersion()
   };
   return item as QuestionaryDTO;
 }
@@ -230,6 +242,8 @@ export function normalizeQuestionaryDTO(data: QuestionaryDTO): QuestionaryDTO {
   data._creationDate = data.creationDate ? transform.toDate(new Date(data.creationDate), 'MMM/d/yy h:mm a') : '-';
   data._updatedDate = data.updatedDate ? transform.toDate(new Date(data.updatedDate), 'MMM/d/yy h:mm a') : '-';
   data.type = data.type || QuizType.trivia;
+  data.version = data.version || setVersion();
+  data.file = data.file || '';
 
   if (typeof data.tags == 'string') {
     data.tags = JSON.parse(data.tags);
@@ -319,6 +333,51 @@ export function normalizeAttemptDTO(data: AttemptDTO): AttemptDTO {
   }
 
   return data;
+}
+
+export function setVersion(interaction = 1) {
+  const date = new Date();
+  const pad = value => String(value).padStart(2, '0');
+
+  const timestamp =
+    date.getFullYear() +
+    pad(date.getMonth() + 1) +
+    pad(date.getDate());
+
+  return `${timestamp}.${pad(interaction)}`;
+}
+
+export function isValidVersion(version) {
+  if (typeof version !== 'string') return false;
+  const match = version.match(/^(\d{4})(\d{2})(\d{2})\.(\d{2,})$/);
+  if (!match) return false;
+  const [, year, month, day] = match;
+  const date = new Date(+year, +month - 1, +day);
+  return (
+    date.getFullYear() === +year &&
+    date.getMonth() === +month - 1 &&
+    date.getDate() === +day
+  );
+}
+
+export function compareVersions(version1, version2) {
+  if (!isValidVersion(version1) || !isValidVersion(version2)) {
+    throw new Error('Una o ambas versiones tienen un formato inválido.');
+  }
+
+  const [date1, interaction1] = version1.split('.');
+  const [date2, interaction2] = version2.split('.');
+
+  if (date1 > date2) return 1;
+  if (date1 < date2) return -1;
+
+  const a = Number(interaction1);
+  const b = Number(interaction2);
+
+  if (a > b) return 1;
+  if (a < b) return -1;
+
+  return 0;
 }
 
 // the nexts functions prepare data to show stadistics for each type
@@ -515,7 +574,9 @@ export const questionnaire_table_querys = {
           [creationDate] INTEGER,
           [updatedDate] INTEGER,
           [questionsCount] INTEGER,
-          [questions] TEXT
+          [questions] TEXT,
+          [version] TEXT,
+          [file] TEXT
       );
     `
   },
@@ -567,9 +628,11 @@ export const questionnaire_table_querys = {
         [creationDate],
         [updatedDate],
         [questionsCount],
-        [questions]
+        [questions],
+        [version],
+        [file]
       )
-      VALUES ( ?, ?, ?, ?, ?, ?, ?, ? )
+      VALUES ( ?, ?, ?, ?, ?, ?, ?, ?, ?, ? )
       RETURNING *;
     `
   },
@@ -585,7 +648,9 @@ export const questionnaire_table_querys = {
         [creationDate],
         [updatedDate],
         [questionsCount],
-        [questions]
+        [questions],
+        [version],
+        [file]
       )
       VALUES (
         :questionaryId,
@@ -596,7 +661,9 @@ export const questionnaire_table_querys = {
         :creationDate,
         :updatedDate,
         :questionsCount,
-        :questions
+        :questions,
+        :version,
+        :file
       )
       ON CONFLICT(questionaryId) DO UPDATE SET
         uuid = excluded.[uuid],
@@ -606,7 +673,9 @@ export const questionnaire_table_querys = {
         creationDate = excluded.[creationDate],
         updatedDate = excluded.[updatedDate],
         questionsCount = excluded.[questionsCount],
-        questions = excluded.[questions]
+        questions = excluded.[questions],
+        version = excluded.[version],
+        file = excluded.[file]
       RETURNING *;
     `
   },

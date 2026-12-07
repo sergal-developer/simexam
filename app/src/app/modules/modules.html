@@ -4,7 +4,7 @@
 </div>
 
 <ng-container *ngIf="loadingGlobalData">
-    <div class="arrange --full-screen screen-slider {{ uistate }} {{ uisubstate }}">
+    <div class="arrange --full-screen screen-slider glass glass-no-border {{ uistate }} {{ uisubstate }}">
         <div class="screen-slider-container -count-10" [ngClass]="{
             '-view-1': screen === _screen.register,
             '-view-2': screen === _screen.dashboard,
@@ -22,8 +22,10 @@
             </div>
 
             <div class="screen-slider-view">
-                <dashboard [selected]="submodule" class="_screen screen_main" *ngIf="screen === _screen.dashboard"
-                    (onChange)="onChangeUI($event)"></dashboard>
+                <!-- <dashboard [selected]="submodule" class="_screen screen_main" *ngIf="screen === _screen.dashboard"
+                    (onChange)="onChangeUI($event)"></dashboard> -->
+                <mainboard [selected]="submodule" class="_screen screen_main" *ngIf="screen === _screen.dashboard"
+                    (onChange)="onChangeUI($event)"></mainboard>
             </div>
 
             <div class="screen-slider-view">
@@ -59,7 +61,6 @@
             <div class="screen-slider-view">
                 <dbclient class="_screen screen_quiz" *ngIf="screen === _screen.dbclient"></dbclient>
             </div>
-
         </div>
     </div>
 
@@ -68,9 +69,9 @@
         <div class="background-item shape-1"><img src="../../assets/shape-1.svg" alt=""></div>
         <div class="background-item shape-2"><img src="../../assets/shape-2.svg" alt=""></div>
         <div class="background-item shape-3"><img src="../../assets/shape-3.svg" alt=""></div>
-        <div class="background-item shape-4"><img src="../../assets/shape-4.svg" alt=""></div>
+        <div class="background-item shape-4"><img src="../../assets/shape-8.svg" alt=""></div>
         <div class="background-item shape-5"><img src="../../assets/shape-5.svg" alt=""></div>
-        <div class="background-item shape-6"><img src="../../assets/shape-6.svg" alt=""></div>
+        <div class="background-item shape-6"><img src="../../assets/shape-9.svg" alt=""></div>
         <!-- </div> -->
     </div>
 </ng-container>

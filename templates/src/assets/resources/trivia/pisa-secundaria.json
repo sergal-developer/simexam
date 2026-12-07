@@ -1,0 +1,4068 @@
+{
+    "version": "20261201.01",
+    "title": "Examen PISA para secundaria",
+    "time": 60,
+    "tags": [
+        "español",
+        "prueba"
+    ],
+    "questionsCount": 100,
+    "questions": [
+        {
+            "question": "Una botella contiene 1.5 litros de agua. Si se beben 0.4 litros, ¿cuánta agua queda?",
+            "explanation": "Se resta 0.4 a 1.5: 1.5 - 0.4 = 1.1 litros.",
+            "hint": "Resta la cantidad que se bebe de la cantidad inicial.",
+            "tags": [
+                "español",
+                "matemáticas"
+            ],
+            "answers": [
+                {
+                    "answer": "1.1 litros",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "1.9 litros"
+                },
+                {
+                    "answer": "0.9 litros"
+                },
+                {
+                    "answer": "1.4 litros"
+                }
+            ]
+        },
+        {
+            "question": "Una biblioteca tiene 240 libros y presta 25% de ellos durante una semana. ¿Cuántos libros presta?",
+            "explanation": "El 25% de 240 es 240 × 0.25 = 60 libros.",
+            "hint": "Convierte 25% a una fracción o decimal.",
+            "tags": [
+                "español",
+                "porcentajes"
+            ],
+            "answers": [
+                {
+                    "answer": "40 libros"
+                },
+                {
+                    "answer": "50 libros"
+                },
+                {
+                    "answer": "60 libros",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "80 libros"
+                }
+            ]
+        },
+        {
+            "question": "Una estudiante recorre 3 kilómetros en 20 minutos. Manteniendo la misma velocidad, ¿cuántos kilómetros recorrerá en 60 minutos?",
+            "explanation": "60 minutos son tres veces 20 minutos, por lo que recorrerá tres veces 3 km: 9 km.",
+            "hint": "Compara 60 minutos con 20 minutos.",
+            "tags": [
+                "español",
+                "proporcionalidad"
+            ],
+            "answers": [
+                {
+                    "answer": "6 km"
+                },
+                {
+                    "answer": "9 km",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "12 km"
+                },
+                {
+                    "answer": "15 km"
+                }
+            ]
+        },
+        {
+            "question": "Un jardín rectangular mide 8 metros de largo y 5 metros de ancho. ¿Cuál es su área?",
+            "explanation": "El área de un rectángulo se obtiene multiplicando largo por ancho: 8 × 5 = 40 m².",
+            "hint": "Usa la fórmula área = largo × ancho.",
+            "tags": [
+                "español",
+                "geometría"
+            ],
+            "answers": [
+                {
+                    "answer": "13 m²"
+                },
+                {
+                    "answer": "26 m²"
+                },
+                {
+                    "answer": "40 m²",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "80 m²"
+                }
+            ]
+        },
+        {
+            "question": "Una familia paga $800 por un servicio y recibe un descuento del 10%. ¿Cuánto debe pagar después del descuento?",
+            "explanation": "El 10% de $800 es $80. Al restarlo, quedan $720.",
+            "hint": "Calcula primero el 10% y después réstalo al precio original.",
+            "tags": [
+                "español",
+                "porcentajes"
+            ],
+            "answers": [
+                {
+                    "answer": "$700"
+                },
+                {
+                    "answer": "$720",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "$780"
+                },
+                {
+                    "answer": "$790"
+                }
+            ]
+        },
+        {
+            "question": "En una encuesta, 18 de 30 estudiantes prefieren leer novelas. ¿Qué fracción simplificada representa esta cantidad?",
+            "explanation": "18/30 se simplifica dividiendo numerador y denominador entre 6, obteniendo 3/5.",
+            "hint": "Busca el máximo divisor común de 18 y 30.",
+            "tags": [
+                "español",
+                "fracciones"
+            ],
+            "answers": [
+                {
+                    "answer": "2/5"
+                },
+                {
+                    "answer": "3/5",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "4/5"
+                },
+                {
+                    "answer": "5/6"
+                }
+            ]
+        },
+        {
+            "question": "Una temperatura pasa de 6 °C a -2 °C. ¿Cuántos grados disminuyó?",
+            "explanation": "La diferencia entre 6 y -2 es 8 grados, por lo que la temperatura disminuyó 8 °C.",
+            "hint": "Calcula 6 - (-2).",
+            "tags": [
+                "español",
+                "números enteros"
+            ],
+            "answers": [
+                {
+                    "answer": "4 °C"
+                },
+                {
+                    "answer": "6 °C"
+                },
+                {
+                    "answer": "8 °C",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "10 °C"
+                }
+            ]
+        },
+        {
+            "question": "Un automóvil consume 6 litros de gasolina por cada 100 km. ¿Cuántos litros necesitará para recorrer 300 km?",
+            "explanation": "300 km representan tres veces 100 km, así que se necesitan 6 × 3 = 18 litros.",
+            "hint": "300 es tres veces 100.",
+            "tags": [
+                "español",
+                "proporcionalidad"
+            ],
+            "answers": [
+                {
+                    "answer": "12 litros"
+                },
+                {
+                    "answer": "15 litros"
+                },
+                {
+                    "answer": "18 litros",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "24 litros"
+                }
+            ]
+        },
+        {
+            "question": "¿Cuál es el promedio de las calificaciones 7, 8, 9 y 10?",
+            "explanation": "Se suman las calificaciones: 7 + 8 + 9 + 10 = 34. Después se divide entre 4: 34/4 = 8.5.",
+            "hint": "Suma todos los valores y divide entre la cantidad de datos.",
+            "tags": [
+                "español",
+                "estadística"
+            ],
+            "answers": [
+                {
+                    "answer": "8"
+                },
+                {
+                    "answer": "8.5",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "9"
+                },
+                {
+                    "answer": "9.5"
+                }
+            ]
+        },
+        {
+            "question": "En una bolsa hay 3 canicas rojas y 2 azules. Si se extrae una canica al azar, ¿cuál es la probabilidad de que sea azul?",
+            "explanation": "Hay 2 canicas azules de un total de 5, por lo que la probabilidad es 2/5.",
+            "hint": "Divide los casos favorables entre el total de casos.",
+            "tags": [
+                "español",
+                "probabilidad"
+            ],
+            "answers": [
+                {
+                    "answer": "1/5"
+                },
+                {
+                    "answer": "2/5",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "1/2"
+                },
+                {
+                    "answer": "3/5"
+                }
+            ]
+        },
+        {
+            "question": "Lee: 'El uso excesivo de agua puede reducir las reservas disponibles para las comunidades'. ¿Cuál es la idea principal?",
+            "explanation": "La oración relaciona el consumo excesivo con la disminución de las reservas de agua.",
+            "hint": "Identifica la relación principal entre causa y consecuencia.",
+            "tags": [
+                "español",
+                "comprensión lectora"
+            ],
+            "answers": [
+                {
+                    "answer": "El agua no tiene utilidad para las comunidades."
+                },
+                {
+                    "answer": "El consumo excesivo puede disminuir las reservas de agua.",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "Todas las comunidades tienen demasiada agua."
+                },
+                {
+                    "answer": "Las reservas de agua aumentan con el consumo."
+                }
+            ]
+        },
+        {
+            "question": "Lee: 'María salió temprano porque debía llegar a tiempo a una cita'. ¿Por qué salió temprano María?",
+            "explanation": "El texto indica directamente que salió temprano para llegar a tiempo a una cita.",
+            "hint": "Busca la causa introducida por la palabra 'porque'.",
+            "tags": [
+                "español",
+                "comprensión lectora"
+            ],
+            "answers": [
+                {
+                    "answer": "Porque quería dormir."
+                },
+                {
+                    "answer": "Porque tenía una cita y quería llegar a tiempo.",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "Porque perdió el autobús."
+                },
+                {
+                    "answer": "Porque estaba lloviendo."
+                }
+            ]
+        },
+        {
+            "question": "Un artículo afirma: 'Las bicicletas no producen emisiones directas durante su uso'. ¿Qué conclusión está respaldada por esta afirmación?",
+            "explanation": "La afirmación permite concluir que las bicicletas no generan emisiones directas mientras se utilizan.",
+            "hint": "Distingue entre emisiones directas durante el uso y otros posibles impactos.",
+            "tags": [
+                "español",
+                "lectura"
+            ],
+            "answers": [
+                {
+                    "answer": "Las bicicletas no tienen ningún impacto ambiental posible."
+                },
+                {
+                    "answer": "Las bicicletas no producen emisiones directas mientras se usan.",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "Todos deben usar bicicletas."
+                },
+                {
+                    "answer": "Las bicicletas son siempre más rápidas que los automóviles."
+                }
+            ]
+        },
+        {
+            "question": "Una noticia informa que una ciudad plantó 2,000 árboles en un año y 3,000 al siguiente. ¿Qué porcentaje aumentó la cantidad de árboles plantados?",
+            "explanation": "El aumento fue de 1,000 árboles. 1,000 representa el 50% de 2,000.",
+            "hint": "Divide el aumento entre la cantidad inicial.",
+            "tags": [
+                "español",
+                "porcentajes"
+            ],
+            "answers": [
+                {
+                    "answer": "25%"
+                },
+                {
+                    "answer": "40%"
+                },
+                {
+                    "answer": "50%",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "60%"
+                }
+            ]
+        },
+        {
+            "question": "Un experimento compara dos plantas iguales: una recibe luz solar y otra permanece en oscuridad. ¿Qué variable se está modificando principalmente?",
+            "explanation": "La condición que cambia entre las dos plantas es la cantidad de luz recibida.",
+            "hint": "Identifica el factor que el investigador cambia deliberadamente.",
+            "tags": [
+                "español",
+                "ciencias"
+            ],
+            "answers": [
+                {
+                    "answer": "El tipo de planta"
+                },
+                {
+                    "answer": "La cantidad de luz",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "El tamaño de la maceta"
+                },
+                {
+                    "answer": "La especie de planta"
+                }
+            ]
+        },
+        {
+            "question": "¿Cuál es la función principal de las raíces de una planta?",
+            "explanation": "Las raíces ayudan a absorber agua y minerales del suelo y también contribuyen al anclaje de la planta.",
+            "hint": "Piensa en la parte de la planta que está en contacto con el suelo.",
+            "tags": [
+                "español",
+                "biología"
+            ],
+            "answers": [
+                {
+                    "answer": "Absorber agua y minerales y sujetar la planta.",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "Producir semillas exclusivamente."
+                },
+                {
+                    "answer": "Capturar sonidos."
+                },
+                {
+                    "answer": "Producir luz."
+                }
+            ]
+        },
+        {
+            "question": "¿Qué gas necesitan principalmente las plantas para realizar la fotosíntesis?",
+            "explanation": "Las plantas utilizan dióxido de carbono, agua y energía luminosa para producir materia orgánica mediante la fotosíntesis.",
+            "hint": "Es un gas presente en el aire que las plantas incorporan durante la fotosíntesis.",
+            "tags": [
+                "español",
+                "biología"
+            ],
+            "answers": [
+                {
+                    "answer": "Oxígeno"
+                },
+                {
+                    "answer": "Dióxido de carbono",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "Helio"
+                },
+                {
+                    "answer": "Hidrógeno"
+                }
+            ]
+        },
+        {
+            "question": "Cuando un cubo de hielo se derrite, ¿qué cambio de estado ocurre?",
+            "explanation": "El hielo pasa de estado sólido a líquido; este cambio se llama fusión.",
+            "hint": "Observa qué estado tiene el hielo antes y después.",
+            "tags": [
+                "español",
+                "ciencias"
+            ],
+            "answers": [
+                {
+                    "answer": "Evaporación"
+                },
+                {
+                    "answer": "Condensación"
+                },
+                {
+                    "answer": "Fusión",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "Solidificación"
+                }
+            ]
+        },
+        {
+            "question": "¿Qué órgano bombea la sangre por todo el cuerpo humano?",
+            "explanation": "El corazón es un órgano muscular que impulsa la sangre mediante sus contracciones.",
+            "hint": "Es un órgano muscular ubicado en el pecho.",
+            "tags": [
+                "español",
+                "biología"
+            ],
+            "answers": [
+                {
+                    "answer": "Pulmón"
+                },
+                {
+                    "answer": "Corazón",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "Estómago"
+                },
+                {
+                    "answer": "Riñón"
+                }
+            ]
+        },
+        {
+            "question": "Un objeto tiene una masa de 200 g y ocupa 50 cm³. ¿Cuál es su densidad?",
+            "explanation": "La densidad se calcula dividiendo masa entre volumen: 200/50 = 4 g/cm³.",
+            "hint": "Usa densidad = masa ÷ volumen.",
+            "tags": [
+                "español",
+                "física"
+            ],
+            "answers": [
+                {
+                    "answer": "2 g/cm³"
+                },
+                {
+                    "answer": "4 g/cm³",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "10 g/cm³"
+                },
+                {
+                    "answer": "25 g/cm³"
+                }
+            ]
+        },
+        {
+            "question": "¿Qué fuente de energía utiliza directamente la radiación del Sol?",
+            "explanation": "La energía solar aprovecha la radiación proveniente del Sol para generar electricidad o calor.",
+            "hint": "Su nombre está relacionado directamente con el Sol.",
+            "tags": [
+                "español",
+                "energía"
+            ],
+            "answers": [
+                {
+                    "answer": "Energía solar",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "Energía geotérmica"
+                },
+                {
+                    "answer": "Energía nuclear"
+                },
+                {
+                    "answer": "Energía química de combustibles"
+                }
+            ]
+        },
+        {
+            "question": "En una cadena alimentaria, ¿qué organismo suele producir su propio alimento mediante fotosíntesis?",
+            "explanation": "Los productores, como las plantas, elaboran materia orgánica utilizando energía luminosa.",
+            "hint": "Busca el organismo que constituye el inicio de muchas cadenas alimentarias.",
+            "tags": [
+                "español",
+                "ecología"
+            ],
+            "answers": [
+                {
+                    "answer": "Un león"
+                },
+                {
+                    "answer": "Una planta",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "Un hongo"
+                },
+                {
+                    "answer": "Un águila"
+                }
+            ]
+        },
+        {
+            "question": "Una población de conejos aumenta cuando hay suficiente alimento y pocos depredadores. ¿Qué factor favorece directamente ese aumento?",
+            "explanation": "La disponibilidad de alimento proporciona recursos necesarios para la supervivencia y reproducción.",
+            "hint": "Identifica el recurso mencionado que los animales necesitan para vivir.",
+            "tags": [
+                "español",
+                "ecología"
+            ],
+            "answers": [
+                {
+                    "answer": "La escasez de alimento"
+                },
+                {
+                    "answer": "La disponibilidad de alimento",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "El aumento de depredadores"
+                },
+                {
+                    "answer": "La ausencia de agua"
+                }
+            ]
+        },
+        {
+            "question": "Un alumno quiere saber si un fertilizante afecta el crecimiento de una planta. ¿Qué medición sería más útil?",
+            "explanation": "Medir el crecimiento, por ejemplo en centímetros durante un periodo determinado, permite comparar directamente el efecto del fertilizante.",
+            "hint": "Mide la característica que se desea estudiar.",
+            "tags": [
+                "español",
+                "método científico"
+            ],
+            "answers": [
+                {
+                    "answer": "El color de la maceta"
+                },
+                {
+                    "answer": "La altura de la planta",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "El nombre del alumno"
+                },
+                {
+                    "answer": "El día de la semana"
+                }
+            ]
+        },
+        {
+            "question": "Un autobús sale a las 7:35 y llega a las 8:20. ¿Cuánto dura el viaje?",
+            "explanation": "De 7:35 a 8:00 transcurren 25 minutos y de 8:00 a 8:20 otros 20. En total son 45 minutos.",
+            "hint": "Divide el intervalo en dos partes usando las 8:00 como referencia.",
+            "tags": [
+                "español",
+                "tiempo"
+            ],
+            "answers": [
+                {
+                    "answer": "35 minutos"
+                },
+                {
+                    "answer": "40 minutos"
+                },
+                {
+                    "answer": "45 minutos",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "55 minutos"
+                }
+            ]
+        },
+        {
+            "question": "Una tienda registra estas ventas de cuadernos: lunes 20, martes 30, miércoles 25 y jueves 35. ¿Qué día tuvo más ventas?",
+            "explanation": "El valor mayor de la lista es 35, correspondiente al jueves.",
+            "hint": "Busca el número más grande.",
+            "tags": [
+                "español",
+                "interpretación de datos"
+            ],
+            "answers": [
+                {
+                    "answer": "Lunes"
+                },
+                {
+                    "answer": "Martes"
+                },
+                {
+                    "answer": "Miércoles"
+                },
+                {
+                    "answer": "Jueves",
+                    "isCorrect": true
+                }
+            ]
+        },
+        {
+            "question": "En una gráfica, las temperaturas de cuatro días son 18 °C, 22 °C, 20 °C y 25 °C. ¿Cuál fue la temperatura máxima?",
+            "explanation": "La mayor de las cuatro temperaturas es 25 °C.",
+            "hint": "Compara los cuatro valores.",
+            "tags": [
+                "español",
+                "gráficas"
+            ],
+            "answers": [
+                {
+                    "answer": "18 °C"
+                },
+                {
+                    "answer": "20 °C"
+                },
+                {
+                    "answer": "22 °C"
+                },
+                {
+                    "answer": "25 °C",
+                    "isCorrect": true
+                }
+            ]
+        },
+        {
+            "question": "Un tanque tiene capacidad para 500 litros y actualmente contiene 350 litros. ¿Qué porcentaje de su capacidad está lleno?",
+            "explanation": "350/500 = 0.70, que equivale al 70%.",
+            "hint": "Divide la cantidad actual entre la capacidad total y multiplica por 100.",
+            "tags": [
+                "español",
+                "porcentajes"
+            ],
+            "answers": [
+                {
+                    "answer": "60%"
+                },
+                {
+                    "answer": "65%"
+                },
+                {
+                    "answer": "70%",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "75%"
+                }
+            ]
+        },
+        {
+            "question": "Un mapa usa una escala en la que 1 cm representa 5 km. Si dos ciudades están separadas por 7 cm en el mapa, ¿qué distancia real las separa?",
+            "explanation": "Cada centímetro representa 5 km, así que 7 × 5 = 35 km.",
+            "hint": "Multiplica la distancia del mapa por la cantidad de kilómetros representados por cada centímetro.",
+            "tags": [
+                "español",
+                "escala"
+            ],
+            "answers": [
+                {
+                    "answer": "12 km"
+                },
+                {
+                    "answer": "25 km"
+                },
+                {
+                    "answer": "35 km",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "40 km"
+                }
+            ]
+        },
+        {
+            "question": "Un rectángulo tiene un perímetro de 30 cm y uno de sus lados mide 10 cm. ¿Cuánto mide el otro lado?",
+            "explanation": "El perímetro es 2(largo + ancho). Entonces 30 = 2(10 + x), por lo que x = 5 cm.",
+            "hint": "Divide primero el perímetro entre 2.",
+            "tags": [
+                "español",
+                "geometría"
+            ],
+            "answers": [
+                {
+                    "answer": "3 cm"
+                },
+                {
+                    "answer": "5 cm",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "10 cm"
+                },
+                {
+                    "answer": "15 cm"
+                }
+            ]
+        },
+        {
+            "question": "Una secuencia comienza así: 4, 8, 12, 16. ¿Cuál es el siguiente número?",
+            "explanation": "Cada término aumenta en 4, por lo que después de 16 viene 20.",
+            "hint": "Observa cuánto aumenta cada término.",
+            "tags": [
+                "español",
+                "patrones"
+            ],
+            "answers": [
+                {
+                    "answer": "18"
+                },
+                {
+                    "answer": "20",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "22"
+                },
+                {
+                    "answer": "24"
+                }
+            ]
+        },
+        {
+            "question": "Si x + 7 = 15, ¿cuál es el valor de x?",
+            "explanation": "Se resta 7 a ambos lados de la ecuación: x = 15 - 7 = 8.",
+            "hint": "Despeja x restando 7.",
+            "tags": [
+                "español",
+                "álgebra"
+            ],
+            "answers": [
+                {
+                    "answer": "6"
+                },
+                {
+                    "answer": "7"
+                },
+                {
+                    "answer": "8",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "9"
+                }
+            ]
+        },
+        {
+            "question": "Una receta para 4 personas utiliza 300 g de arroz. ¿Cuánto arroz se necesita para 8 personas manteniendo la misma proporción?",
+            "explanation": "8 personas son el doble de 4, por lo que se necesitan 600 g de arroz.",
+            "hint": "La cantidad de personas se duplica.",
+            "tags": [
+                "español",
+                "proporcionalidad"
+            ],
+            "answers": [
+                {
+                    "answer": "450 g"
+                },
+                {
+                    "answer": "500 g"
+                },
+                {
+                    "answer": "600 g",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "800 g"
+                }
+            ]
+        },
+        {
+            "question": "Un grupo de estudiantes obtuvo los resultados 5, 7, 7, 8 y 10. ¿Cuál es la moda?",
+            "explanation": "La moda es el valor que aparece con mayor frecuencia. El número 7 aparece dos veces.",
+            "hint": "Busca el número que se repite más veces.",
+            "tags": [
+                "español",
+                "estadística"
+            ],
+            "answers": [
+                {
+                    "answer": "5"
+                },
+                {
+                    "answer": "7",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "8"
+                },
+                {
+                    "answer": "10"
+                }
+            ]
+        },
+        {
+            "question": "Los datos de una encuesta son 4, 6, 8, 10 y 12. ¿Cuál es la mediana?",
+            "explanation": "Los datos ya están ordenados y el valor central es 8.",
+            "hint": "Busca el valor que queda exactamente en el centro.",
+            "tags": [
+                "español",
+                "estadística"
+            ],
+            "answers": [
+                {
+                    "answer": "6"
+                },
+                {
+                    "answer": "8",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "10"
+                },
+                {
+                    "answer": "12"
+                }
+            ]
+        },
+        {
+            "question": "En una caja hay 4 bolas verdes y 6 amarillas. ¿Cuál es la probabilidad de sacar una bola verde?",
+            "explanation": "Hay 4 casos favorables de un total de 10, por lo que la probabilidad es 4/10 = 2/5.",
+            "hint": "Cuenta las bolas verdes y divídelas entre el total.",
+            "tags": [
+                "español",
+                "probabilidad"
+            ],
+            "answers": [
+                {
+                    "answer": "1/5"
+                },
+                {
+                    "answer": "2/5",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "1/2"
+                },
+                {
+                    "answer": "3/5"
+                }
+            ]
+        },
+        {
+            "question": "Una estudiante lee 15 páginas el lunes, 20 el martes y 25 el miércoles. ¿Cuántas páginas leyó en total?",
+            "explanation": "15 + 20 + 25 = 60 páginas.",
+            "hint": "Suma las páginas de los tres días.",
+            "tags": [
+                "español",
+                "aritmética"
+            ],
+            "answers": [
+                {
+                    "answer": "50"
+                },
+                {
+                    "answer": "55"
+                },
+                {
+                    "answer": "60",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "65"
+                }
+            ]
+        },
+        {
+            "question": "Un producto cuesta $250 antes de impuestos y se aplica un impuesto del 16%. ¿Cuánto se paga de impuesto?",
+            "explanation": "El 16% de $250 es 250 × 0.16 = $40.",
+            "hint": "Multiplica 250 por 0.16.",
+            "tags": [
+                "español",
+                "porcentajes"
+            ],
+            "answers": [
+                {
+                    "answer": "$25"
+                },
+                {
+                    "answer": "$35"
+                },
+                {
+                    "answer": "$40",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "$50"
+                }
+            ]
+        },
+        {
+            "question": "¿Cuál de las siguientes acciones contribuye directamente a reducir la cantidad de residuos enviados a un relleno sanitario?",
+            "explanation": "Separar y reciclar materiales permite recuperar recursos y reducir los residuos que terminan en rellenos sanitarios.",
+            "hint": "Piensa en una acción que permita volver a utilizar materiales.",
+            "tags": [
+                "español",
+                "medio ambiente"
+            ],
+            "answers": [
+                {
+                    "answer": "Separar y reciclar materiales",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "Mezclar todos los residuos"
+                },
+                {
+                    "answer": "Usar productos desechables innecesariamente"
+                },
+                {
+                    "answer": "Tirar residuos en espacios públicos"
+                }
+            ]
+        },
+        {
+            "question": "Una comunidad quiere saber si reducir el alumbrado durante una hora cada noche disminuye el consumo de electricidad. ¿Qué dato debe comparar?",
+            "explanation": "Debe comparar el consumo de electricidad antes y después de aplicar la medida, manteniendo en cuenta periodos comparables.",
+            "hint": "Compara la variable que se quiere modificar.",
+            "tags": [
+                "español",
+                "investigación"
+            ],
+            "answers": [
+                {
+                    "answer": "El color de las lámparas"
+                },
+                {
+                    "answer": "El consumo de electricidad",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "El número de calles de la ciudad"
+                },
+                {
+                    "answer": "La marca de los focos"
+                }
+            ]
+        },
+        {
+            "question": "Una noticia presenta una gráfica sobre la cantidad de lluvia de cinco meses. ¿Qué debe hacer un lector para identificar el mes con mayor precipitación?",
+            "explanation": "Debe comparar los valores de precipitación representados y localizar el más alto.",
+            "hint": "Busca el valor máximo de la gráfica.",
+            "tags": [
+                "español",
+                "interpretación de gráficas"
+            ],
+            "answers": [
+                {
+                    "answer": "Elegir el mes con la barra más alta.",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "Elegir siempre el primer mes."
+                },
+                {
+                    "answer": "Sumar solamente dos meses."
+                },
+                {
+                    "answer": "Elegir el mes con menos lluvia."
+                }
+            ]
+        },
+        {
+            "question": "Un texto dice: 'Aunque el parque está lejos, la familia decidió caminar hasta allí para evitar usar el automóvil'. ¿Qué relación presenta el texto?",
+            "explanation": "La familia decide caminar con el propósito de evitar el uso del automóvil.",
+            "hint": "Identifica la finalidad expresada por 'para'.",
+            "tags": [
+                "español",
+                "comprensión lectora"
+            ],
+            "answers": [
+                {
+                    "answer": "Caminar para evitar usar el automóvil.",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "Usar el automóvil para llegar más tarde."
+                },
+                {
+                    "answer": "Ir al parque porque está cerrado."
+                },
+                {
+                    "answer": "Caminar porque no existe ningún parque."
+                }
+            ]
+        },
+        {
+            "question": "Una escuela quiere determinar si una campaña para ahorrar agua fue efectiva. ¿Qué comparación proporcionaría evidencia útil?",
+            "explanation": "Comparar el consumo de agua antes y después de la campaña permite observar si hubo un cambio asociado con ella.",
+            "hint": "Compara los datos de consumo en dos momentos.",
+            "tags": [
+                "español",
+                "análisis de datos"
+            ],
+            "answers": [
+                {
+                    "answer": "El color de las paredes antes y después."
+                },
+                {
+                    "answer": "El consumo de agua antes y después de la campaña.",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "El número de profesores de la escuela."
+                },
+                {
+                    "answer": "La cantidad de salones del edificio."
+                }
+            ]
+        },
+        {
+            "question": "Una persona camina 2 km hacia el norte y después 2 km hacia el sur hasta regresar al punto inicial. ¿Cuál es su desplazamiento final?",
+            "explanation": "El desplazamiento depende de la posición inicial y final. Como termina donde comenzó, su desplazamiento es cero.",
+            "hint": "Compara la posición final con la posición inicial.",
+            "tags": [
+                "español",
+                "física"
+            ],
+            "answers": [
+                {
+                    "answer": "0 km",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "2 km"
+                },
+                {
+                    "answer": "4 km"
+                },
+                {
+                    "answer": "6 km"
+                }
+            ]
+        },
+        {
+            "question": "Dos objetos tienen la misma masa, pero uno ocupa un volumen menor. ¿Cuál tiene mayor densidad?",
+            "explanation": "Con la misma masa, el objeto que ocupa menor volumen tiene una mayor relación masa/volumen y, por tanto, mayor densidad.",
+            "hint": "Recuerda que densidad = masa ÷ volumen.",
+            "tags": [
+                "español",
+                "física"
+            ],
+            "answers": [
+                {
+                    "answer": "El que ocupa menor volumen",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "El que ocupa mayor volumen"
+                },
+                {
+                    "answer": "Ambos siempre tienen densidad cero"
+                },
+                {
+                    "answer": "No se puede comparar"
+                }
+            ]
+        },
+        {
+            "question": "Un estudiante observa que una planta colocada cerca de una ventana crece hacia la fuente de luz. ¿Qué estímulo está respondiendo la planta?",
+            "explanation": "La planta responde a la luz, orientando su crecimiento hacia ella; este fenómeno se relaciona con el fototropismo.",
+            "hint": "Identifica qué factor ambiental proviene de la ventana.",
+            "tags": [
+                "español",
+                "biología"
+            ],
+            "answers": [
+                {
+                    "answer": "La luz",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "El sonido"
+                },
+                {
+                    "answer": "La gravedad de la Luna"
+                },
+                {
+                    "answer": "El ruido"
+                }
+            ]
+        },
+        {
+            "question": "Una persona quiere comprobar si la temperatura afecta la rapidez con que se disuelve el azúcar. ¿Qué debería mantener constante para realizar una comparación justa?",
+            "explanation": "Para aislar el efecto de la temperatura, factores como la cantidad de azúcar y de agua deben mantenerse constantes.",
+            "hint": "Mantén iguales los factores que no deseas estudiar.",
+            "tags": [
+                "español",
+                "método científico"
+            ],
+            "answers": [
+                {
+                    "answer": "La cantidad de azúcar y agua",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "La temperatura en todos los recipientes"
+                },
+                {
+                    "answer": "Todos los resultados"
+                },
+                {
+                    "answer": "La variable que se quiere investigar"
+                }
+            ]
+        },
+        {
+            "question": "Un grupo obtiene 72 puntos de un máximo de 90. ¿Qué porcentaje de la puntuación máxima obtuvo?",
+            "explanation": "72 ÷ 90 = 0.8, que equivale al 80%.",
+            "hint": "Divide los puntos obtenidos entre el máximo posible y multiplica por 100.",
+            "tags": [
+                "español",
+                "porcentajes"
+            ],
+            "answers": [
+                {
+                    "answer": "70%"
+                },
+                {
+                    "answer": "75%"
+                },
+                {
+                    "answer": "80%",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "90%"
+                }
+            ]
+        },
+        {
+            "question": "Una caja contiene 24 lápices distribuidos por igual en 6 compartimentos. ¿Cuántos lápices hay en cada compartimento?",
+            "explanation": "Se divide el total entre los compartimentos: 24 ÷ 6 = 4.",
+            "hint": "Divide 24 entre 6.",
+            "tags": [
+                "español",
+                "división"
+            ],
+            "answers": [
+                {
+                    "answer": "3"
+                },
+                {
+                    "answer": "4",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "5"
+                },
+                {
+                    "answer": "6"
+                }
+            ]
+        },
+        {
+            "question": "Una escuela tiene 480 estudiantes. Si 3/8 participan en una actividad deportiva, ¿cuántos estudiantes participan?",
+            "explanation": "480 × 3/8 = 60 × 3 = 180 estudiantes.",
+            "hint": "Divide 480 entre 8 y después multiplica el resultado por 3.",
+            "tags": [
+                "español",
+                "fracciones"
+            ],
+            "answers": [
+                {
+                    "answer": "120"
+                },
+                {
+                    "answer": "160"
+                },
+                {
+                    "answer": "180",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "240"
+                }
+            ]
+        },
+        {
+            "question": "Un rectángulo mide 12 cm de largo y 7 cm de ancho. ¿Cuál es su perímetro?",
+            "explanation": "El perímetro es 2 × (12 + 7) = 38 cm.",
+            "hint": "Suma largo y ancho y multiplica por 2.",
+            "tags": [
+                "español",
+                "geometría"
+            ],
+            "answers": [
+                {
+                    "answer": "19 cm"
+                },
+                {
+                    "answer": "28 cm"
+                },
+                {
+                    "answer": "38 cm",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "84 cm"
+                }
+            ]
+        },
+        {
+            "question": "Un estudiante compra 3 cuadernos de $28 cada uno. ¿Cuánto paga en total?",
+            "explanation": "3 × 28 = 84, por lo que paga $84.",
+            "hint": "Multiplica el precio de un cuaderno por la cantidad comprada.",
+            "tags": [
+                "español",
+                "aritmética"
+            ],
+            "answers": [
+                {
+                    "answer": "$74"
+                },
+                {
+                    "answer": "$84",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "$94"
+                },
+                {
+                    "answer": "$104"
+                }
+            ]
+        },
+        {
+            "question": "En una encuesta, 45 de 60 estudiantes respondieron que prefieren realizar actividades al aire libre. ¿Qué porcentaje representa?",
+            "explanation": "45/60 = 0.75, que equivale al 75%.",
+            "hint": "Convierte la fracción 45/60 a porcentaje.",
+            "tags": [
+                "español",
+                "estadística"
+            ],
+            "answers": [
+                {
+                    "answer": "65%"
+                },
+                {
+                    "answer": "70%"
+                },
+                {
+                    "answer": "75%",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "80%"
+                }
+            ]
+        },
+        {
+            "question": "Un texto explica que una región ha recibido menos lluvia durante varios años. ¿Qué dato sería más útil para comprobar esta afirmación?",
+            "explanation": "Los registros históricos de precipitación permiten comparar las cantidades de lluvia de distintos años.",
+            "hint": "Busca datos medibles que puedan compararse a lo largo del tiempo.",
+            "tags": [
+                "español",
+                "análisis de información"
+            ],
+            "answers": [
+                {
+                    "answer": "Registros de precipitación de varios años",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "Opiniones de una sola persona"
+                },
+                {
+                    "answer": "El color de las nubes de un día"
+                },
+                {
+                    "answer": "El número de árboles de una escuela"
+                }
+            ]
+        },
+        {
+            "question": "Una escuela tiene 480 estudiantes. Si el 25% participa en un club deportivo, ¿cuántos estudiantes participan?",
+            "explanation": "El 25% equivale a una cuarta parte. 480 dividido entre 4 es 120.",
+            "hint": "Calcula la cuarta parte de 480.",
+            "tags": [
+                "español",
+                "porcentajes"
+            ],
+            "answers": [
+                {
+                    "answer": "100"
+                },
+                {
+                    "answer": "120",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "140"
+                },
+                {
+                    "answer": "160"
+                }
+            ]
+        },
+        {
+            "question": "Un automóvil recorre 315 kilómetros en 5 horas a velocidad constante. ¿Cuántos kilómetros recorrerá en 8 horas?",
+            "explanation": "La velocidad es 315 ÷ 5 = 63 km/h. En 8 horas recorrerá 63 × 8 = 504 kilómetros.",
+            "hint": "Calcula primero la distancia recorrida en una hora.",
+            "tags": [
+                "español",
+                "proporciones"
+            ],
+            "answers": [
+                {
+                    "answer": "480 km"
+                },
+                {
+                    "answer": "504 km",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "520 km"
+                },
+                {
+                    "answer": "560 km"
+                }
+            ]
+        },
+        {
+            "question": "Una mochila cuesta 750 pesos y tiene un descuento del 20%. ¿Cuál es su precio final?",
+            "explanation": "El 20% de 750 es 150 pesos. Al restar el descuento, 750 - 150 = 600 pesos.",
+            "hint": "Calcula primero cuánto representan 20% de 750.",
+            "tags": [
+                "español",
+                "porcentajes"
+            ],
+            "answers": [
+                {
+                    "answer": "550 pesos"
+                },
+                {
+                    "answer": "600 pesos",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "620 pesos"
+                },
+                {
+                    "answer": "650 pesos"
+                }
+            ]
+        },
+        {
+            "question": "Una receta requiere 3/4 de litro de leche. Si se prepara el doble de la receta, ¿cuánta leche se necesita?",
+            "explanation": "Duplicar 3/4 produce 6/4, que equivale a 1 1/2 litros.",
+            "hint": "Multiplica 3/4 por 2.",
+            "tags": [
+                "español",
+                "fracciones"
+            ],
+            "answers": [
+                {
+                    "answer": "1 litro"
+                },
+                {
+                    "answer": "1 1/4 litros"
+                },
+                {
+                    "answer": "1 1/2 litros",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "2 litros"
+                }
+            ]
+        },
+        {
+            "question": "Un tanque contiene 8.5 litros de agua. Si se utilizan 3.75 litros, ¿cuánta agua queda?",
+            "explanation": "Se resta 3.75 de 8.50: 8.50 - 3.75 = 4.75 litros.",
+            "hint": "Escribe 8.5 como 8.50 antes de restar.",
+            "tags": [
+                "español",
+                "decimales"
+            ],
+            "answers": [
+                {
+                    "answer": "4.25 litros"
+                },
+                {
+                    "answer": "4.5 litros"
+                },
+                {
+                    "answer": "4.75 litros",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "5.25 litros"
+                }
+            ]
+        },
+        {
+            "question": "Un rectángulo mide 14 metros de largo y 9 metros de ancho. ¿Cuál es su área?",
+            "explanation": "El área de un rectángulo se obtiene multiplicando largo por ancho: 14 × 9 = 126 metros cuadrados.",
+            "hint": "Usa la fórmula largo × ancho.",
+            "tags": [
+                "español",
+                "geometría"
+            ],
+            "answers": [
+                {
+                    "answer": "46 m²"
+                },
+                {
+                    "answer": "112 m²"
+                },
+                {
+                    "answer": "126 m²",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "140 m²"
+                }
+            ]
+        },
+        {
+            "question": "Un jardín cuadrado tiene lados de 11 metros. ¿Cuál es su perímetro?",
+            "explanation": "Un cuadrado tiene cuatro lados iguales. Su perímetro es 4 × 11 = 44 metros.",
+            "hint": "Multiplica la medida del lado por cuatro.",
+            "tags": [
+                "español",
+                "geometría"
+            ],
+            "answers": [
+                {
+                    "answer": "22 m"
+                },
+                {
+                    "answer": "33 m"
+                },
+                {
+                    "answer": "44 m",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "121 m"
+                }
+            ]
+        },
+        {
+            "question": "Las calificaciones de un estudiante son 7, 8, 9, 8 y 10. ¿Cuál es su promedio?",
+            "explanation": "La suma es 42 y hay cinco calificaciones. 42 ÷ 5 = 8.4.",
+            "hint": "Suma las cinco calificaciones y divide entre cinco.",
+            "tags": [
+                "español",
+                "estadística"
+            ],
+            "answers": [
+                {
+                    "answer": "7.8"
+                },
+                {
+                    "answer": "8"
+                },
+                {
+                    "answer": "8.4",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "8.8"
+                }
+            ]
+        },
+        {
+            "question": "En una bolsa hay 4 bolas rojas, 7 azules y 3 verdes. ¿Qué color tiene mayor probabilidad de ser elegido al azar?",
+            "explanation": "Hay 7 bolas azules, más que de cualquier otro color. Por eso, azul es el resultado más probable.",
+            "hint": "Compara las cantidades de cada color.",
+            "tags": [
+                "español",
+                "probabilidad"
+            ],
+            "answers": [
+                {
+                    "answer": "Rojo"
+                },
+                {
+                    "answer": "Azul",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "Verde"
+                },
+                {
+                    "answer": "Todos tienen la misma probabilidad."
+                }
+            ]
+        },
+        {
+            "question": "Una secuencia comienza con 6, 10, 14, 18. ¿Cuál es el siguiente número?",
+            "explanation": "Cada número aumenta en 4. Por lo tanto, 18 + 4 = 22.",
+            "hint": "Observa cuánto aumenta cada término.",
+            "tags": [
+                "español",
+                "patrones"
+            ],
+            "answers": [
+                {
+                    "answer": "20"
+                },
+                {
+                    "answer": "21"
+                },
+                {
+                    "answer": "22",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "24"
+                }
+            ]
+        },
+        {
+            "question": "Si 3x + 5 = 20, ¿cuál es el valor de x?",
+            "explanation": "Se resta 5 de ambos lados y queda 3x = 15. Después se divide entre 3, obteniendo x = 5.",
+            "hint": "Primero elimina el 5 y después divide entre 3.",
+            "tags": [
+                "español",
+                "álgebra"
+            ],
+            "answers": [
+                {
+                    "answer": "3"
+                },
+                {
+                    "answer": "5",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "7"
+                },
+                {
+                    "answer": "15"
+                }
+            ]
+        },
+        {
+            "question": "Una familia consume 2.4 litros de agua por la mañana y 1.85 litros por la tarde. ¿Cuánto consume en total?",
+            "explanation": "Se suman 2.40 + 1.85 = 4.25 litros.",
+            "hint": "Alinea correctamente las posiciones decimales.",
+            "tags": [
+                "español",
+                "decimales"
+            ],
+            "answers": [
+                {
+                    "answer": "3.25 litros"
+                },
+                {
+                    "answer": "4.15 litros"
+                },
+                {
+                    "answer": "4.25 litros",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "4.35 litros"
+                }
+            ]
+        },
+        {
+            "question": "Una escuela recolectó 125 kg de papel, 75 kg de plástico y 50 kg de vidrio. ¿Cuántos kilogramos recolectó en total?",
+            "explanation": "Se suman 125 + 75 + 50 = 250 kg.",
+            "hint": "Suma las tres cantidades.",
+            "tags": [
+                "español",
+                "datos"
+            ],
+            "answers": [
+                {
+                    "answer": "200 kg"
+                },
+                {
+                    "answer": "225 kg"
+                },
+                {
+                    "answer": "250 kg",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "275 kg"
+                }
+            ]
+        },
+        {
+            "question": "Una gráfica registra 18 días soleados, 7 nublados y 5 lluviosos. ¿Qué porcentaje de los días fueron soleados?",
+            "explanation": "En total hay 30 días. La fracción de días soleados es 18/30 = 0.6, equivalente al 60%.",
+            "hint": "Calcula primero el total de días.",
+            "tags": [
+                "español",
+                "estadística"
+            ],
+            "answers": [
+                {
+                    "answer": "50%"
+                },
+                {
+                    "answer": "60%",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "65%"
+                },
+                {
+                    "answer": "70%"
+                }
+            ]
+        },
+        {
+            "question": "Lee el texto: 'Las abejas transportan polen de una flor a otra mientras buscan alimento. Este proceso permite que muchas plantas se reproduzcan.' ¿Cuál es la idea principal?",
+            "explanation": "El texto destaca que las abejas transportan polen y que esto favorece la reproducción de las plantas.",
+            "hint": "Identifica la relación entre las abejas y las plantas.",
+            "tags": [
+                "español",
+                "comprensión"
+            ],
+            "answers": [
+                {
+                    "answer": "Las abejas solamente producen miel."
+                },
+                {
+                    "answer": "Las abejas ayudan a la reproducción de muchas plantas.",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "Las flores no necesitan polen."
+                },
+                {
+                    "answer": "Todas las plantas son alimento de las abejas."
+                }
+            ]
+        },
+        {
+            "question": "Lee: 'Sofía salió de casa con un paraguas porque las nubes eran oscuras y el pronóstico anunciaba lluvia.' ¿Por qué llevó el paraguas?",
+            "explanation": "Las nubes oscuras y el pronóstico de lluvia hicieron que Sofía esperara que lloviera.",
+            "hint": "Relaciona el pronóstico con la decisión de Sofía.",
+            "tags": [
+                "español",
+                "comprensión"
+            ],
+            "answers": [
+                {
+                    "answer": "Porque hacía mucho calor."
+                },
+                {
+                    "answer": "Porque esperaba lluvia.",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "Porque iba a nadar."
+                },
+                {
+                    "answer": "Porque quería protegerse del sol."
+                }
+            ]
+        },
+        {
+            "question": "Un cartel dice: 'Apaga las luces cuando salgas del salón'. ¿Cuál es su propósito principal?",
+            "explanation": "El cartel busca promover una acción que reduzca el consumo innecesario de electricidad.",
+            "hint": "Piensa en qué conducta intenta promover el cartel.",
+            "tags": [
+                "español",
+                "comprensión"
+            ],
+            "answers": [
+                {
+                    "answer": "Explicar cómo funciona una lámpara."
+                },
+                {
+                    "answer": "Promover el ahorro de electricidad.",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "Describir los tipos de focos."
+                },
+                {
+                    "answer": "Anunciar una competencia."
+                }
+            ]
+        },
+        {
+            "question": "Un texto explica que dormir adecuadamente ayuda a mantener la atención durante el día. ¿Cuál conclusión es razonable?",
+            "explanation": "Si dormir adecuadamente favorece la atención, es razonable concluir que un buen descanso puede ayudar a concentrarse.",
+            "hint": "Relaciona el sueño con la capacidad de atención.",
+            "tags": [
+                "español",
+                "comprensión"
+            ],
+            "answers": [
+                {
+                    "answer": "Dormir hace innecesario estudiar."
+                },
+                {
+                    "answer": "Dormir adecuadamente puede favorecer la concentración.",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "Todas las personas necesitan exactamente el mismo tiempo de sueño."
+                },
+                {
+                    "answer": "Estudiar siempre impide dormir."
+                }
+            ]
+        },
+        {
+            "question": "Una noticia afirma: 'El municipio plantó 800 árboles en cuatro parques durante el mes de junio'. ¿Qué dato aparece directamente en la noticia?",
+            "explanation": "La noticia indica explícitamente que fueron plantados 800 árboles.",
+            "hint": "Busca una cantidad mencionada directamente.",
+            "tags": [
+                "español",
+                "lectura"
+            ],
+            "answers": [
+                {
+                    "answer": "El costo de cada árbol."
+                },
+                {
+                    "answer": "La cantidad de árboles plantados.",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "La especie de cada árbol."
+                },
+                {
+                    "answer": "La edad de los árboles."
+                }
+            ]
+        },
+        {
+            "question": "Un estudiante lee dos textos sobre reciclaje. Uno explica cómo separar residuos y otro presenta estadísticas sobre la basura generada. ¿Qué tienen en común?",
+            "explanation": "Aunque tienen diferentes propósitos, ambos textos tratan sobre los residuos y su manejo.",
+            "hint": "Identifica el tema compartido.",
+            "tags": [
+                "español",
+                "comprensión"
+            ],
+            "answers": [
+                {
+                    "answer": "Ambos tratan sobre residuos y reciclaje.",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "Ambos son cuentos de ficción."
+                },
+                {
+                    "answer": "Ambos explican el funcionamiento de los automóviles."
+                },
+                {
+                    "answer": "Ambos describen animales."
+                }
+            ]
+        },
+        {
+            "question": "Un tren sale a las 7:45 y llega a las 10:15. ¿Cuánto dura el viaje?",
+            "explanation": "De 7:45 a 9:45 transcurren dos horas y de 9:45 a 10:15 pasan 30 minutos. En total son 2 horas y 30 minutos.",
+            "hint": "Divide el intervalo en horas completas y minutos restantes.",
+            "tags": [
+                "español",
+                "tiempo"
+            ],
+            "answers": [
+                {
+                    "answer": "2 horas"
+                },
+                {
+                    "answer": "2 horas y 15 minutos"
+                },
+                {
+                    "answer": "2 horas y 30 minutos",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "3 horas"
+                }
+            ]
+        },
+        {
+            "question": "Un mapa tiene una escala de 1 cm = 12 km. Si dos ciudades están separadas por 5 cm en el mapa, ¿qué distancia real las separa?",
+            "explanation": "Cada centímetro representa 12 kilómetros. Por tanto, 5 × 12 = 60 kilómetros.",
+            "hint": "Multiplica los centímetros por los kilómetros representados.",
+            "tags": [
+                "español",
+                "escala"
+            ],
+            "answers": [
+                {
+                    "answer": "48 km"
+                },
+                {
+                    "answer": "50 km"
+                },
+                {
+                    "answer": "60 km",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "72 km"
+                }
+            ]
+        },
+        {
+            "question": "Una familia tiene 900 pesos para comprar alimentos y gasta 675 pesos. ¿Cuánto dinero le queda?",
+            "explanation": "Se resta 675 de 900: 900 - 675 = 225 pesos.",
+            "hint": "Resta el gasto del presupuesto disponible.",
+            "tags": [
+                "español",
+                "matemáticas"
+            ],
+            "answers": [
+                {
+                    "answer": "175 pesos"
+                },
+                {
+                    "answer": "200 pesos"
+                },
+                {
+                    "answer": "225 pesos",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "275 pesos"
+                }
+            ]
+        },
+        {
+            "question": "Una caja contiene 72 lápices y se reparten por igual entre 8 estudiantes. ¿Cuántos lápices recibe cada estudiante?",
+            "explanation": "Se divide 72 entre 8: 72 ÷ 8 = 9 lápices por estudiante.",
+            "hint": "Divide el total entre el número de estudiantes.",
+            "tags": [
+                "español",
+                "división"
+            ],
+            "answers": [
+                {
+                    "answer": "8"
+                },
+                {
+                    "answer": "9",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "10"
+                },
+                {
+                    "answer": "12"
+                }
+            ]
+        },
+        {
+            "question": "Una familia reemplaza bolsas desechables por bolsas reutilizables. ¿Qué problema ambiental puede ayudar a reducir esta acción?",
+            "explanation": "Las bolsas reutilizables pueden disminuir el consumo de bolsas de un solo uso y, por tanto, reducir la cantidad de residuos plásticos.",
+            "hint": "Piensa en el efecto de utilizar un objeto varias veces.",
+            "tags": [
+                "español",
+                "medio ambiente"
+            ],
+            "answers": [
+                {
+                    "answer": "La producción de residuos plásticos.",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "La cantidad de luz solar."
+                },
+                {
+                    "answer": "La duración del día."
+                },
+                {
+                    "answer": "La formación de montañas."
+                }
+            ]
+        },
+        {
+            "question": "Cuando el agua líquida se calienta y pasa al estado gaseoso, ¿qué cambio de estado ocurre?",
+            "explanation": "El paso del estado líquido al gaseoso se denomina evaporación.",
+            "hint": "Identifica el cambio de líquido a gas.",
+            "tags": [
+                "español",
+                "ciencias"
+            ],
+            "answers": [
+                {
+                    "answer": "Fusión"
+                },
+                {
+                    "answer": "Evaporación",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "Condensación"
+                },
+                {
+                    "answer": "Solidificación"
+                }
+            ]
+        },
+        {
+            "question": "Un cubo de hielo se deja sobre una mesa y después de un tiempo se convierte en agua líquida. ¿Qué ocurrió?",
+            "explanation": "El hielo recibió calor del ambiente y pasó de sólido a líquido. Este proceso se llama fusión.",
+            "hint": "El hielo es agua en estado sólido.",
+            "tags": [
+                "español",
+                "ciencias"
+            ],
+            "answers": [
+                {
+                    "answer": "Se produjo una fusión.",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "Se produjo una condensación."
+                },
+                {
+                    "answer": "Se produjo una evaporación."
+                },
+                {
+                    "answer": "Se produjo una solidificación."
+                }
+            ]
+        },
+        {
+            "question": "¿Cuál es la principal fuente de energía que impulsa procesos como la fotosíntesis y participa en el ciclo del agua?",
+            "explanation": "El Sol proporciona la energía necesaria para la fotosíntesis y es una fuente fundamental de energía para el ciclo del agua.",
+            "hint": "Piensa en la estrella que proporciona luz y calor a la Tierra.",
+            "tags": [
+                "español",
+                "ciencias"
+            ],
+            "answers": [
+                {
+                    "answer": "La Luna"
+                },
+                {
+                    "answer": "El Sol",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "Las nubes"
+                },
+                {
+                    "answer": "El suelo"
+                }
+            ]
+        },
+        {
+            "question": "En una cadena alimentaria, las plantas son consumidas por los insectos y los insectos por las aves. ¿Cuál organismo es el productor?",
+            "explanation": "Las plantas producen su propio alimento mediante la fotosíntesis, por lo que son productores.",
+            "hint": "Busca el organismo que fabrica su propio alimento.",
+            "tags": [
+                "español",
+                "ecología"
+            ],
+            "answers": [
+                {
+                    "answer": "Las plantas",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "Los insectos"
+                },
+                {
+                    "answer": "Las aves"
+                },
+                {
+                    "answer": "Todos son productores."
+                }
+            ]
+        },
+        {
+            "question": "Un estudiante quiere investigar si la cantidad de agua influye en el crecimiento de una planta. ¿Cuál diseño experimental es más adecuado?",
+            "explanation": "Debe variar la cantidad de agua y mantener constantes otras condiciones como luz, suelo y tipo de planta.",
+            "hint": "En un experimento controlado se cambia principalmente la variable que se quiere estudiar.",
+            "tags": [
+                "español",
+                "método científico"
+            ],
+            "answers": [
+                {
+                    "answer": "Cambiar simultáneamente agua, luz y suelo."
+                },
+                {
+                    "answer": "Variar solamente la cantidad de agua y mantener las demás condiciones constantes.",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "Usar plantas diferentes y no registrar resultados."
+                },
+                {
+                    "answer": "Cambiar únicamente el tipo de maceta y mantener desconocida la cantidad de agua."
+                }
+            ]
+        },
+        {
+            "question": "Un río presenta una disminución en la cantidad de peces. ¿Qué investigación ayudaría a determinar si la contaminación del agua es una posible causa?",
+            "explanation": "Medir contaminantes o indicadores de calidad del agua y compararlos con la cantidad de peces proporciona información relevante para analizar la posible relación.",
+            "hint": "Busca información sobre las dos variables relacionadas.",
+            "tags": [
+                "español",
+                "ciencias"
+            ],
+            "answers": [
+                {
+                    "answer": "Medir únicamente la longitud del río."
+                },
+                {
+                    "answer": "Comparar la calidad del agua con registros de la población de peces.",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "Contar los árboles de la ciudad."
+                },
+                {
+                    "answer": "Preguntar cuál es el pez favorito de los habitantes."
+                }
+            ]
+        },
+        {
+            "question": "Una escuela quiere conocer el medio de transporte que utilizan sus estudiantes para llegar a clases. ¿Qué método permite obtener esa información directamente?",
+            "explanation": "Una encuesta permite preguntar directamente a los estudiantes qué medio de transporte utilizan.",
+            "hint": "Busca un método que recoja respuestas de los estudiantes.",
+            "tags": [
+                "español",
+                "datos"
+            ],
+            "answers": [
+                {
+                    "answer": "Realizar una encuesta.",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "Observar el clima."
+                },
+                {
+                    "answer": "Medir el tamaño de la escuela."
+                },
+                {
+                    "answer": "Consultar un mapa sin preguntar a los estudiantes."
+                }
+            ]
+        },
+        {
+            "question": "Una gráfica muestra las ventas de una tienda: lunes 24, martes 31, miércoles 27 y jueves 38. ¿Qué día tuvo más ventas?",
+            "explanation": "La cantidad mayor es 38, correspondiente al jueves.",
+            "hint": "Busca el número más grande.",
+            "tags": [
+                "español",
+                "estadística"
+            ],
+            "answers": [
+                {
+                    "answer": "Lunes"
+                },
+                {
+                    "answer": "Martes"
+                },
+                {
+                    "answer": "Miércoles"
+                },
+                {
+                    "answer": "Jueves",
+                    "isCorrect": true
+                }
+            ]
+        },
+        {
+            "question": "En una clase hay 14 niñas y 21 niños. ¿Qué porcentaje del grupo son niñas?",
+            "explanation": "Hay 35 estudiantes en total. 14 ÷ 35 = 0.4, que equivale al 40%.",
+            "hint": "Calcula primero cuántos estudiantes hay en total.",
+            "tags": [
+                "español",
+                "porcentajes"
+            ],
+            "answers": [
+                {
+                    "answer": "30%"
+                },
+                {
+                    "answer": "35%"
+                },
+                {
+                    "answer": "40%",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "45%"
+                }
+            ]
+        },
+        {
+            "question": "Una botella contiene 1.75 litros de agua. ¿Cuántos mililitros contiene?",
+            "explanation": "Un litro equivale a 1000 mililitros. Por tanto, 1.75 litros equivalen a 1750 mililitros.",
+            "hint": "Multiplica los litros por 1000.",
+            "tags": [
+                "español",
+                "unidades"
+            ],
+            "answers": [
+                {
+                    "answer": "750 ml"
+                },
+                {
+                    "answer": "1000 ml"
+                },
+                {
+                    "answer": "1750 ml",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "2750 ml"
+                }
+            ]
+        },
+        {
+            "question": "Una bicicleta recorre 18 kilómetros en 45 minutos. ¿Cuántos kilómetros recorrerá en 90 minutos si mantiene la misma velocidad?",
+            "explanation": "90 minutos es el doble de 45 minutos. Por ello, la distancia también se duplica: 18 × 2 = 36 kilómetros.",
+            "hint": "Compara 90 minutos con 45 minutos.",
+            "tags": [
+                "español",
+                "proporciones"
+            ],
+            "answers": [
+                {
+                    "answer": "27 km"
+                },
+                {
+                    "answer": "30 km"
+                },
+                {
+                    "answer": "36 km",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "45 km"
+                }
+            ]
+        },
+        {
+            "question": "Una tienda aumenta el precio de un producto de 400 a 460 pesos. ¿Qué porcentaje de aumento representa?",
+            "explanation": "El aumento es de 60 pesos. 60 ÷ 400 = 0.15, equivalente al 15%.",
+            "hint": "Divide el aumento entre el precio original.",
+            "tags": [
+                "español",
+                "porcentajes"
+            ],
+            "answers": [
+                {
+                    "answer": "10%"
+                },
+                {
+                    "answer": "12%"
+                },
+                {
+                    "answer": "15%",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "20%"
+                }
+            ]
+        },
+        {
+            "question": "Una bolsa contiene 10 fichas numeradas del 1 al 10. ¿Cuál es la probabilidad de sacar una ficha con un número par?",
+            "explanation": "Hay cinco números pares entre 1 y 10: 2, 4, 6, 8 y 10. Por tanto, la probabilidad es 5/10 = 1/2.",
+            "hint": "Cuenta cuántos números pares hay entre 1 y 10.",
+            "tags": [
+                "español",
+                "probabilidad"
+            ],
+            "answers": [
+                {
+                    "answer": "1/4"
+                },
+                {
+                    "answer": "1/3"
+                },
+                {
+                    "answer": "1/2",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "3/4"
+                }
+            ]
+        },
+        {
+            "question": "Una estudiante mide una planta cada semana. Sus alturas son 12 cm, 15 cm, 18 cm y 21 cm. ¿Cuál es el crecimiento promedio por semana entre la primera y la cuarta medición?",
+            "explanation": "La planta aumentó 21 - 12 = 9 cm durante tres intervalos semanales. El crecimiento promedio fue 9 ÷ 3 = 3 cm por semana.",
+            "hint": "Calcula primero el crecimiento total y luego divide entre los tres intervalos.",
+            "tags": [
+                "español",
+                "datos"
+            ],
+            "answers": [
+                {
+                    "answer": "2 cm"
+                },
+                {
+                    "answer": "3 cm",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "4 cm"
+                },
+                {
+                    "answer": "5 cm"
+                }
+            ]
+        },
+        {
+            "question": "Un texto afirma que una ciudad construyó ciclovías y posteriormente aumentó el uso de bicicletas. ¿Qué dato adicional sería útil para analizar esta relación?",
+            "explanation": "Los datos sobre el uso de bicicletas antes de construir las ciclovías permiten comparar la situación anterior con la posterior.",
+            "hint": "Busca un dato que permita establecer una comparación temporal.",
+            "tags": [
+                "español",
+                "análisis"
+            ],
+            "answers": [
+                {
+                    "answer": "El color de las bicicletas."
+                },
+                {
+                    "answer": "El número de ciclistas antes de construir las ciclovías.",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "La marca de los cascos."
+                },
+                {
+                    "answer": "El nombre del primer ciclista de la ciudad."
+                }
+            ]
+        },
+        {
+            "question": "Un experimento compara dos tipos de suelo para determinar cuál permite un mayor crecimiento de una planta. ¿Qué condiciones deberían mantenerse iguales?",
+            "explanation": "Para comparar justamente los suelos, factores como cantidad de agua, luz, temperatura y tipo de planta deben mantenerse constantes.",
+            "hint": "Solo debe cambiar la variable que se quiere comparar.",
+            "tags": [
+                "español",
+                "método científico"
+            ],
+            "answers": [
+                {
+                    "answer": "El tipo de suelo y también todas las demás condiciones."
+                },
+                {
+                    "answer": "La cantidad de agua, la luz y el tipo de planta.",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "El suelo, la luz y el agua simultáneamente."
+                },
+                {
+                    "answer": "Todas las variables deben cambiar."
+                }
+            ]
+        },
+        {
+            "question": "Una familia utiliza 3 focos durante 5 horas al día. Si cada foco consume 10 unidades de energía por hora, ¿cuánta energía consumen los tres focos en un día?",
+            "explanation": "Los tres focos consumen 3 × 10 = 30 unidades por hora. Durante 5 horas consumen 30 × 5 = 150 unidades.",
+            "hint": "Multiplica primero el consumo de un foco por el número de focos.",
+            "tags": [
+                "español",
+                "energía"
+            ],
+            "answers": [
+                {
+                    "answer": "50 unidades"
+                },
+                {
+                    "answer": "100 unidades"
+                },
+                {
+                    "answer": "150 unidades",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "200 unidades"
+                }
+            ]
+        },
+        {
+            "question": "Una persona camina 2.75 km por la mañana y 3.4 km por la tarde. ¿Cuántos kilómetros camina en total?",
+            "explanation": "Se escribe 3.4 como 3.40 y se suma 2.75 + 3.40 = 6.15 kilómetros.",
+            "hint": "Alinea los decimales antes de sumar.",
+            "tags": [
+                "español",
+                "decimales"
+            ],
+            "answers": [
+                {
+                    "answer": "5.95 km"
+                },
+                {
+                    "answer": "6.05 km"
+                },
+                {
+                    "answer": "6.15 km",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "6.25 km"
+                }
+            ]
+        },
+        {
+            "question": "Una escuela tiene 6 salones con 32 estudiantes en cada uno. ¿Cuántos estudiantes hay en total?",
+            "explanation": "Se multiplican 6 salones por 32 estudiantes: 6 × 32 = 192.",
+            "hint": "Multiplica el número de salones por los estudiantes de cada salón.",
+            "tags": [
+                "español",
+                "multiplicación"
+            ],
+            "answers": [
+                {
+                    "answer": "172"
+                },
+                {
+                    "answer": "182"
+                },
+                {
+                    "answer": "192",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "202"
+                }
+            ]
+        },
+        {
+            "question": "Un producto cuesta 1,200 pesos y aumenta su precio en 10%. ¿Cuál será su nuevo precio?",
+            "explanation": "El 10% de 1,200 es 120. Al sumar el aumento al precio original: 1,200 + 120 = 1,320 pesos.",
+            "hint": "Calcula el 10% y súmalo al precio original.",
+            "tags": [
+                "español",
+                "porcentajes"
+            ],
+            "answers": [
+                {
+                    "answer": "1,280 pesos"
+                },
+                {
+                    "answer": "1,300 pesos"
+                },
+                {
+                    "answer": "1,320 pesos",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "1,400 pesos"
+                }
+            ]
+        },
+        {
+            "question": "Un texto señala que una región recibió menos lluvia este año que el año anterior. ¿Qué información permite comprobar directamente esa afirmación?",
+            "explanation": "Se necesitan registros de precipitación de ambos años para compararlos y determinar cuál tuvo menos lluvia.",
+            "hint": "Necesitas datos comparables de los dos años.",
+            "tags": [
+                "español",
+                "evidencia"
+            ],
+            "answers": [
+                {
+                    "answer": "La temperatura de un solo día."
+                },
+                {
+                    "answer": "Los registros de lluvia de ambos años.",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "La cantidad de habitantes de la región."
+                },
+                {
+                    "answer": "El color del cielo."
+                }
+            ]
+        },
+        {
+            "question": "Una estudiante quiere saber si una pelota rebota más cuando cae desde una mayor altura. ¿Qué variable debe modificar principalmente?",
+            "explanation": "La variable independiente debe ser la altura desde la que se deja caer la pelota, mientras se mantienen constantes otras condiciones.",
+            "hint": "Cambia la característica que quieres estudiar.",
+            "tags": [
+                "español",
+                "ciencias"
+            ],
+            "answers": [
+                {
+                    "answer": "La altura desde la que cae la pelota.",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "El color de la pelota."
+                },
+                {
+                    "answer": "El nombre del estudiante."
+                },
+                {
+                    "answer": "La hora del día sin registrar la altura."
+                }
+            ]
+        },
+        {
+            "question": "Un autobús tiene 48 asientos y 36 están ocupados. ¿Qué fracción simplificada de los asientos está ocupada?",
+            "explanation": "La fracción es 36/48. Al dividir ambos términos entre 12 se obtiene 3/4.",
+            "hint": "Escribe ocupados sobre el total y simplifica.",
+            "tags": [
+                "español",
+                "fracciones"
+            ],
+            "answers": [
+                {
+                    "answer": "1/2"
+                },
+                {
+                    "answer": "2/3"
+                },
+                {
+                    "answer": "3/4",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "4/5"
+                }
+            ]
+        },
+        {
+            "question": "Una encuesta pregunta a los estudiantes cuál es su asignatura favorita. ¿Qué tipo de información se obtiene principalmente?",
+            "explanation": "La asignatura favorita representa una categoría o preferencia, no una medida numérica continua.",
+            "hint": "Piensa si las respuestas son cantidades o categorías.",
+            "tags": [
+                "español",
+                "estadística"
+            ],
+            "answers": [
+                {
+                    "answer": "Datos categóricos.",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "Distancias."
+                },
+                {
+                    "answer": "Temperaturas."
+                },
+                {
+                    "answer": "Longitudes."
+                }
+            ]
+        },
+        {
+            "question": "Un rectángulo tiene un área de 72 cm² y un ancho de 8 cm. ¿Cuál es su largo?",
+            "explanation": "El área es largo × ancho. Por tanto, el largo es 72 ÷ 8 = 9 cm.",
+            "hint": "Divide el área entre el ancho.",
+            "tags": [
+                "español",
+                "geometría"
+            ],
+            "answers": [
+                {
+                    "answer": "7 cm"
+                },
+                {
+                    "answer": "8 cm"
+                },
+                {
+                    "answer": "9 cm",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "10 cm"
+                }
+            ]
+        },
+        {
+            "question": "Una población de bacterias comienza con 200 bacterias y se duplica cada hora. ¿Cuántas habrá después de tres horas?",
+            "explanation": "Después de una hora hay 400, después de dos hay 800 y después de tres horas hay 1,600 bacterias.",
+            "hint": "Duplica la cantidad tres veces.",
+            "tags": [
+                "español",
+                "patrones"
+            ],
+            "answers": [
+                {
+                    "answer": "600"
+                },
+                {
+                    "answer": "800"
+                },
+                {
+                    "answer": "1,200"
+                },
+                {
+                    "answer": "1,600",
+                    "isCorrect": true
+                }
+            ]
+        },
+        {
+            "question": "Una moneda equilibrada se lanza una vez. ¿Cuál es la probabilidad de obtener cruz?",
+            "explanation": "Una moneda equilibrada tiene dos resultados igualmente probables: cara y cruz. Por eso, la probabilidad de cruz es 1/2.",
+            "hint": "Hay dos resultados igualmente posibles.",
+            "tags": [
+                "español",
+                "probabilidad"
+            ],
+            "answers": [
+                {
+                    "answer": "1/4"
+                },
+                {
+                    "answer": "1/2",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "2/3"
+                },
+                {
+                    "answer": "1"
+                }
+            ]
+        },
+        {
+            "question": "Una escuela quiere reducir el consumo de agua. ¿Cuál acción contribuye directamente a ese objetivo?",
+            "explanation": "Reparar fugas evita que se desperdicie agua y reduce el consumo innecesario.",
+            "hint": "Busca una acción que evite la pérdida de agua.",
+            "tags": [
+                "español",
+                "medio ambiente"
+            ],
+            "answers": [
+                {
+                    "answer": "Dejar abiertas las llaves."
+                },
+                {
+                    "answer": "Reparar las fugas de agua.",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "Aumentar el tiempo de las duchas."
+                },
+                {
+                    "answer": "Lavar diariamente los patios con agua potable."
+                }
+            ]
+        },
+        {
+            "question": "Un estudiante afirma que todos los animales que viven en el agua son peces. ¿Cuál ejemplo demuestra que la afirmación es incorrecta?",
+            "explanation": "El delfín vive en el agua, pero es un mamífero y no un pez. Por ello, es un contraejemplo.",
+            "hint": "Busca un animal acuático que no sea un pez.",
+            "tags": [
+                "español",
+                "ciencias"
+            ],
+            "answers": [
+                {
+                    "answer": "Atún"
+                },
+                {
+                    "answer": "Salmón"
+                },
+                {
+                    "answer": "Delfín",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "Trucha"
+                }
+            ]
+        },
+        {
+            "question": "Un grupo registra las temperaturas de una ciudad durante cuatro días: 18 °C, 22 °C, 20 °C y 24 °C. ¿Cuál es la temperatura media?",
+            "explanation": "La suma es 18 + 22 + 20 + 24 = 84. Al dividir entre cuatro días se obtiene 21 °C.",
+            "hint": "Suma las cuatro temperaturas y divide entre cuatro.",
+            "tags": [
+                "español",
+                "estadística"
+            ],
+            "answers": [
+                {
+                    "answer": "20 °C"
+                },
+                {
+                    "answer": "21 °C",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "22 °C"
+                },
+                {
+                    "answer": "23 °C"
+                }
+            ]
+        },
+        {
+            "question": "Una familia decide utilizar focos LED que proporcionan una iluminación similar consumiendo menos electricidad. ¿Cuál es un posible beneficio?",
+            "explanation": "Si los focos consumen menos electricidad para proporcionar una iluminación similar, pueden reducir el consumo energético.",
+            "hint": "Relaciona menor consumo con ahorro de energía.",
+            "tags": [
+                "español",
+                "energía"
+            ],
+            "answers": [
+                {
+                    "answer": "Aumentar el consumo eléctrico."
+                },
+                {
+                    "answer": "Reducir el consumo de electricidad.",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "Eliminar la necesidad de luz natural."
+                },
+                {
+                    "answer": "Hacer que todos los aparatos consuman menos automáticamente."
+                }
+            ]
+        },
+        {
+            "question": "Una receta para 5 personas utiliza 400 gramos de arroz. ¿Cuánto arroz se necesita para 15 personas manteniendo la misma proporción?",
+            "explanation": "15 personas son tres veces 5. Por lo tanto, se necesitan 400 × 3 = 1,200 gramos.",
+            "hint": "15 es tres veces 5.",
+            "tags": [
+                "español",
+                "proporciones"
+            ],
+            "answers": [
+                {
+                    "answer": "800 g"
+                },
+                {
+                    "answer": "1,000 g"
+                },
+                {
+                    "answer": "1,200 g",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "1,500 g"
+                }
+            ]
+        },
+        {
+            "question": "Una gráfica muestra que una escuela recolectó 90 kg de papel, 60 kg de plástico y 30 kg de vidrio. ¿Qué porcentaje del total corresponde al papel?",
+            "explanation": "El total es 180 kg. El papel representa 90/180 = 1/2, es decir, 50%.",
+            "hint": "Calcula primero el total recolectado.",
+            "tags": [
+                "español",
+                "estadística"
+            ],
+            "answers": [
+                {
+                    "answer": "40%"
+                },
+                {
+                    "answer": "45%"
+                },
+                {
+                    "answer": "50%",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "60%"
+                }
+            ]
+        },
+        {
+            "question": "Una estudiante coloca una planta al sol y otra en sombra, pero les proporciona la misma cantidad de agua. ¿Por qué es útil mantener igual la cantidad de agua?",
+            "explanation": "Mantener el agua constante permite estudiar el efecto de la luz sin que otra variable introduzca una diferencia adicional.",
+            "hint": "Piensa en cómo se controla una variable que no se quiere investigar.",
+            "tags": [
+                "español",
+                "método científico"
+            ],
+            "answers": [
+                {
+                    "answer": "Para controlar una variable del experimento.",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "Para cambiar dos variables al mismo tiempo."
+                },
+                {
+                    "answer": "Para evitar registrar los resultados."
+                },
+                {
+                    "answer": "Para garantizar cualquier resultado deseado."
+                }
+            ]
+        },
+        {
+            "question": "Un ciclista recorre 36 km en 2 horas. Si mantiene la misma velocidad, ¿cuánto tardará en recorrer 90 km?",
+            "explanation": "La velocidad es 36 ÷ 2 = 18 km/h. Para recorrer 90 km necesita 90 ÷ 18 = 5 horas.",
+            "hint": "Calcula primero la velocidad por hora.",
+            "tags": [
+                "español",
+                "proporciones"
+            ],
+            "answers": [
+                {
+                    "answer": "4 horas"
+                },
+                {
+                    "answer": "4.5 horas"
+                },
+                {
+                    "answer": "5 horas",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "6 horas"
+                }
+            ]
+        },
+        {
+            "question": "Una estudiante tiene 3/5 de una barra de chocolate y la divide en tres partes iguales. ¿Qué fracción del chocolate original representa cada parte?",
+            "explanation": "Dividir 3/5 entre 3 equivale a 3/5 × 1/3 = 1/5.",
+            "hint": "Divide la fracción entre tres.",
+            "tags": [
+                "español",
+                "fracciones"
+            ],
+            "answers": [
+                {
+                    "answer": "1/5",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "1/3"
+                },
+                {
+                    "answer": "2/5"
+                },
+                {
+                    "answer": "3/5"
+                }
+            ]
+        },
+        {
+            "question": "Un artículo afirma que hacer ejercicio regularmente puede mejorar la condición física. ¿Qué evidencia sería más adecuada para evaluar esa afirmación?",
+            "explanation": "Comparar indicadores de condición física antes y después de un periodo de ejercicio permite observar cambios relacionados con la actividad.",
+            "hint": "Busca una comparación antes-después que mida la condición física.",
+            "tags": [
+                "español",
+                "evidencia"
+            ],
+            "answers": [
+                {
+                    "answer": "El color de la ropa deportiva."
+                },
+                {
+                    "answer": "Mediciones de condición física antes y después del periodo de ejercicio.",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "La marca de los zapatos."
+                },
+                {
+                    "answer": "El deporte favorito de personas que no hacen ejercicio."
+                }
+            ]
+        },
+        {
+            "question": "Una familia produce 18 kg de residuos en una semana y logra reducirlos en 6 kg. ¿Qué porcentaje de reducción consiguió?",
+            "explanation": "La reducción es de 6 kg sobre 18 kg. 6 ÷ 18 = 1/3, equivalente aproximadamente al 33.3%.",
+            "hint": "Divide la cantidad reducida entre la cantidad original.",
+            "tags": [
+                "español",
+                "porcentajes"
+            ],
+            "answers": [
+                {
+                    "answer": "20%"
+                },
+                {
+                    "answer": "25%"
+                },
+                {
+                    "answer": "33.3% aproximadamente",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "40%"
+                }
+            ]
+        },
+        {
+            "question": "Una familia consume 240 litros de agua al día. Si reduce su consumo en un 15%, ¿cuántos litros consumirá diariamente?",
+            "explanation": "El 15% de 240 es 36. Al restar 36 de 240 se obtienen 204 litros.",
+            "hint": "Calcula primero el 15% de 240.",
+            "tags": [
+                "español",
+                "porcentajes"
+            ],
+            "answers": [
+                {
+                    "answer": "196 litros"
+                },
+                {
+                    "answer": "204 litros",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "216 litros"
+                },
+                {
+                    "answer": "225 litros"
+                }
+            ]
+        },
+        {
+            "question": "Un automóvil recorre 360 km utilizando 24 litros de gasolina. ¿Cuál es su rendimiento promedio en kilómetros por litro?",
+            "explanation": "Se divide la distancia entre los litros utilizados: 360 ÷ 24 = 15 km por litro.",
+            "hint": "Divide la distancia recorrida entre el combustible utilizado.",
+            "tags": [
+                "español",
+                "proporcionalidad"
+            ],
+            "answers": [
+                {
+                    "answer": "12 km/L"
+                },
+                {
+                    "answer": "15 km/L",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "18 km/L"
+                },
+                {
+                    "answer": "20 km/L"
+                }
+            ]
+        },
+        {
+            "question": "Una tienda aumenta el precio de una mochila de $600 en un 20%. ¿Cuál es su nuevo precio?",
+            "explanation": "El 20% de $600 es $120. Al sumar $120 al precio original se obtiene $720.",
+            "hint": "Calcula el aumento y agrégalo al precio original.",
+            "tags": [
+                "español",
+                "porcentajes"
+            ],
+            "answers": [
+                {
+                    "answer": "$680"
+                },
+                {
+                    "answer": "$700"
+                },
+                {
+                    "answer": "$720",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "$800"
+                }
+            ]
+        },
+        {
+            "question": "Un tanque tiene 3/4 de su capacidad ocupada. Si su capacidad total es de 800 litros, ¿cuántos litros contiene?",
+            "explanation": "800 × 3/4 = 600 litros.",
+            "hint": "Divide 800 entre 4 y multiplica el resultado por 3.",
+            "tags": [
+                "español",
+                "fracciones"
+            ],
+            "answers": [
+                {
+                    "answer": "500 litros"
+                },
+                {
+                    "answer": "600 litros",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "650 litros"
+                },
+                {
+                    "answer": "700 litros"
+                }
+            ]
+        },
+        {
+            "question": "Un estudiante obtuvo 72 puntos de un máximo de 90 en una prueba. ¿Qué porcentaje de aciertos representa?",
+            "explanation": "72 ÷ 90 = 0.8, equivalente al 80%.",
+            "hint": "Divide los puntos obtenidos entre el máximo y multiplica por 100.",
+            "tags": [
+                "español",
+                "porcentajes"
+            ],
+            "answers": [
+                {
+                    "answer": "70%"
+                },
+                {
+                    "answer": "75%"
+                },
+                {
+                    "answer": "80%",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "85%"
+                }
+            ]
+        },
+        {
+            "question": "Un rectángulo tiene un área de 96 cm² y un largo de 12 cm. ¿Cuál es su ancho?",
+            "explanation": "El ancho se obtiene dividiendo el área entre el largo: 96 ÷ 12 = 8 cm.",
+            "hint": "Usa área = largo × ancho.",
+            "tags": [
+                "español",
+                "geometría"
+            ],
+            "answers": [
+                {
+                    "answer": "6 cm"
+                },
+                {
+                    "answer": "8 cm",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "10 cm"
+                },
+                {
+                    "answer": "12 cm"
+                }
+            ]
+        },
+        {
+            "question": "Una ciclista recorre 18 km en 45 minutos. Si mantiene la misma velocidad, ¿cuántos kilómetros recorrerá en 2 horas?",
+            "explanation": "45 minutos son 0.75 horas. La velocidad es 18 ÷ 0.75 = 24 km/h. En 2 horas recorrerá 48 km.",
+            "hint": "Convierte 45 minutos a horas y calcula la velocidad.",
+            "tags": [
+                "español",
+                "proporcionalidad"
+            ],
+            "answers": [
+                {
+                    "answer": "36 km"
+                },
+                {
+                    "answer": "42 km"
+                },
+                {
+                    "answer": "48 km",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "54 km"
+                }
+            ]
+        },
+        {
+            "question": "La secuencia 5, 10, 20, 40 continúa siguiendo el mismo patrón. ¿Cuál es el siguiente término?",
+            "explanation": "Cada término se obtiene multiplicando el anterior por 2. Por lo tanto, 40 × 2 = 80.",
+            "hint": "Observa la relación multiplicativa entre términos consecutivos.",
+            "tags": [
+                "español",
+                "patrones"
+            ],
+            "answers": [
+                {
+                    "answer": "60"
+                },
+                {
+                    "answer": "70"
+                },
+                {
+                    "answer": "80",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "100"
+                }
+            ]
+        },
+        {
+            "question": "Si 3x - 5 = 16, ¿cuál es el valor de x?",
+            "explanation": "Se suma 5 a ambos lados: 3x = 21. Después se divide entre 3: x = 7.",
+            "hint": "Primero elimina el -5 y después divide entre 3.",
+            "tags": [
+                "español",
+                "álgebra"
+            ],
+            "answers": [
+                {
+                    "answer": "5"
+                },
+                {
+                    "answer": "6"
+                },
+                {
+                    "answer": "7",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "8"
+                }
+            ]
+        },
+        {
+            "question": "Un número aumentado en 12 es igual a 35. ¿Cuál es el número?",
+            "explanation": "Si x + 12 = 35, entonces x = 35 - 12 = 23.",
+            "hint": "Resta 12 a 35.",
+            "tags": [
+                "español",
+                "álgebra"
+            ],
+            "answers": [
+                {
+                    "answer": "21"
+                },
+                {
+                    "answer": "22"
+                },
+                {
+                    "answer": "23",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "24"
+                }
+            ]
+        },
+        {
+            "question": "Las edades de cinco estudiantes son 13, 14, 14, 15 y 19 años. ¿Cuál es la mediana?",
+            "explanation": "Los datos están ordenados y el valor central es 14.",
+            "hint": "Busca el valor que ocupa la posición central.",
+            "tags": [
+                "español",
+                "estadística"
+            ],
+            "answers": [
+                {
+                    "answer": "13"
+                },
+                {
+                    "answer": "14",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "15"
+                },
+                {
+                    "answer": "19"
+                }
+            ]
+        },
+        {
+            "question": "Los resultados de una encuesta son 8, 7, 9, 6 y 10. ¿Cuál es el promedio?",
+            "explanation": "La suma es 40 y hay 5 datos. 40 ÷ 5 = 8.",
+            "hint": "Suma los cinco valores y divide entre 5.",
+            "tags": [
+                "español",
+                "estadística"
+            ],
+            "answers": [
+                {
+                    "answer": "7"
+                },
+                {
+                    "answer": "8",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "8.5"
+                },
+                {
+                    "answer": "9"
+                }
+            ]
+        },
+        {
+            "question": "Una bolsa contiene 5 bolas rojas, 3 verdes y 2 azules. ¿Cuál es la probabilidad de sacar una bola verde?",
+            "explanation": "Hay 3 bolas verdes de un total de 10, por lo que la probabilidad es 3/10.",
+            "hint": "Divide los casos favorables entre el total de bolas.",
+            "tags": [
+                "español",
+                "probabilidad"
+            ],
+            "answers": [
+                {
+                    "answer": "1/5"
+                },
+                {
+                    "answer": "3/10",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "1/3"
+                },
+                {
+                    "answer": "1/2"
+                }
+            ]
+        },
+        {
+            "question": "Al lanzar un dado de seis caras una vez, ¿cuál es la probabilidad de obtener un número par?",
+            "explanation": "Los números pares son 2, 4 y 6: hay 3 resultados favorables de 6 posibles. La probabilidad es 3/6 = 1/2.",
+            "hint": "Cuenta los números pares del dado.",
+            "tags": [
+                "español",
+                "probabilidad"
+            ],
+            "answers": [
+                {
+                    "answer": "1/6"
+                },
+                {
+                    "answer": "1/3"
+                },
+                {
+                    "answer": "1/2",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "2/3"
+                }
+            ]
+        },
+        {
+            "question": "Un autobús sale a las 6:45 y llega a las 8:10. ¿Cuánto dura el recorrido?",
+            "explanation": "De 6:45 a 7:45 transcurre una hora y de 7:45 a 8:10 transcurren 25 minutos. Son 85 minutos en total.",
+            "hint": "Divide el recorrido en intervalos de una hora y minutos restantes.",
+            "tags": [
+                "español",
+                "tiempo"
+            ],
+            "answers": [
+                {
+                    "answer": "75 minutos"
+                },
+                {
+                    "answer": "80 minutos"
+                },
+                {
+                    "answer": "85 minutos",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "95 minutos"
+                }
+            ]
+        },
+        {
+            "question": "Un mapa utiliza una escala de 1 cm por cada 8 km. Dos localidades están separadas por 6.5 cm en el mapa. ¿Cuál es la distancia real?",
+            "explanation": "6.5 × 8 = 52 km.",
+            "hint": "Multiplica los centímetros del mapa por 8.",
+            "tags": [
+                "español",
+                "escala"
+            ],
+            "answers": [
+                {
+                    "answer": "42 km"
+                },
+                {
+                    "answer": "48 km"
+                },
+                {
+                    "answer": "52 km",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "56 km"
+                }
+            ]
+        },
+        {
+            "question": "Una caja rectangular mide 10 cm de largo, 6 cm de ancho y 4 cm de alto. ¿Cuál es su volumen?",
+            "explanation": "El volumen de un prisma rectangular es largo × ancho × alto: 10 × 6 × 4 = 240 cm³.",
+            "hint": "Multiplica las tres dimensiones.",
+            "tags": [
+                "español",
+                "geometría"
+            ],
+            "answers": [
+                {
+                    "answer": "120 cm³"
+                },
+                {
+                    "answer": "200 cm³"
+                },
+                {
+                    "answer": "240 cm³",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "260 cm³"
+                }
+            ]
+        },
+        {
+            "question": "Un triángulo tiene una base de 14 cm y una altura de 9 cm. ¿Cuál es su área?",
+            "explanation": "El área es base × altura ÷ 2: 14 × 9 ÷ 2 = 63 cm².",
+            "hint": "Recuerda que el área de un triángulo es la mitad del área de un rectángulo con la misma base y altura.",
+            "tags": [
+                "español",
+                "geometría"
+            ],
+            "answers": [
+                {
+                    "answer": "56 cm²"
+                },
+                {
+                    "answer": "63 cm²",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "72 cm²"
+                },
+                {
+                    "answer": "126 cm²"
+                }
+            ]
+        },
+        {
+            "question": "Un ángulo mide 35°. ¿Cuánto mide su complemento?",
+            "explanation": "Los ángulos complementarios suman 90°. Por tanto, 90 - 35 = 55°.",
+            "hint": "Los ángulos complementarios suman 90 grados.",
+            "tags": [
+                "español",
+                "geometría"
+            ],
+            "answers": [
+                {
+                    "answer": "45°"
+                },
+                {
+                    "answer": "50°"
+                },
+                {
+                    "answer": "55°",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "65°"
+                }
+            ]
+        },
+        {
+            "question": "Una planta crece 4 cm durante la primera semana, 6 cm durante la segunda y 5 cm durante la tercera. ¿Cuánto creció en total?",
+            "explanation": "4 + 6 + 5 = 15 cm.",
+            "hint": "Suma los crecimientos de las tres semanas.",
+            "tags": [
+                "español",
+                "medición"
+            ],
+            "answers": [
+                {
+                    "answer": "13 cm"
+                },
+                {
+                    "answer": "14 cm"
+                },
+                {
+                    "answer": "15 cm",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "16 cm"
+                }
+            ]
+        },
+        {
+            "question": "¿Qué órgano del sistema respiratorio es el principal responsable del intercambio de oxígeno y dióxido de carbono?",
+            "explanation": "Los alvéolos pulmonares son estructuras donde ocurre principalmente el intercambio de gases entre el aire y la sangre.",
+            "hint": "Piensa en las pequeñas estructuras dentro de los pulmones.",
+            "tags": [
+                "español",
+                "biología"
+            ],
+            "answers": [
+                {
+                    "answer": "Alvéolos",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "Esófago"
+                },
+                {
+                    "answer": "Estómago"
+                },
+                {
+                    "answer": "Riñones"
+                }
+            ]
+        },
+        {
+            "question": "¿Cuál es la función principal de los glóbulos rojos?",
+            "explanation": "Los glóbulos rojos transportan principalmente oxígeno mediante la hemoglobina.",
+            "hint": "Relaciona estas células con el transporte de gases en la sangre.",
+            "tags": [
+                "español",
+                "biología"
+            ],
+            "answers": [
+                {
+                    "answer": "Producir hormonas"
+                },
+                {
+                    "answer": "Transportar oxígeno",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "Digerir alimentos"
+                },
+                {
+                    "answer": "Formar huesos"
+                }
+            ]
+        },
+        {
+            "question": "¿Qué proceso permite a las plantas producir glucosa utilizando luz, agua y dióxido de carbono?",
+            "explanation": "La fotosíntesis utiliza energía luminosa para transformar agua y dióxido de carbono en materia orgánica, principalmente glucosa, liberando oxígeno.",
+            "hint": "Es el proceso mediante el cual las plantas producen su propio alimento.",
+            "tags": [
+                "español",
+                "biología"
+            ],
+            "answers": [
+                {
+                    "answer": "Respiración"
+                },
+                {
+                    "answer": "Fotosíntesis",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "Digestión"
+                },
+                {
+                    "answer": "Fermentación"
+                }
+            ]
+        },
+        {
+            "question": "Una sustancia pasa de líquido a gas al aumentar su temperatura. ¿Qué cambio de estado está ocurriendo?",
+            "explanation": "El paso de líquido a gas se denomina vaporización, que puede ocurrir mediante evaporación o ebullición.",
+            "hint": "Identifica el estado inicial y el estado final.",
+            "tags": [
+                "español",
+                "ciencias"
+            ],
+            "answers": [
+                {
+                    "answer": "Fusión"
+                },
+                {
+                    "answer": "Solidificación"
+                },
+                {
+                    "answer": "Vaporización",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "Condensación"
+                }
+            ]
+        },
+        {
+            "question": "¿Cuál de las siguientes situaciones representa una transformación química?",
+            "explanation": "Cuando el hierro se oxida se forman nuevas sustancias, por lo que ocurre un cambio químico.",
+            "hint": "Busca una situación en la que se formen sustancias nuevas.",
+            "tags": [
+                "español",
+                "química"
+            ],
+            "answers": [
+                {
+                    "answer": "Derretir hielo"
+                },
+                {
+                    "answer": "Cortar papel"
+                },
+                {
+                    "answer": "Oxidación del hierro",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "Evaporar agua"
+                }
+            ]
+        },
+        {
+            "question": "Un objeto de 2 kg recibe una fuerza neta de 10 N. ¿Cuál es su aceleración?",
+            "explanation": "Según la segunda ley de Newton, a = F/m. Entonces 10 N ÷ 2 kg = 5 m/s².",
+            "hint": "Usa la relación fuerza = masa × aceleración.",
+            "tags": [
+                "español",
+                "física"
+            ],
+            "answers": [
+                {
+                    "answer": "2 m/s²"
+                },
+                {
+                    "answer": "5 m/s²",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "10 m/s²"
+                },
+                {
+                    "answer": "20 m/s²"
+                }
+            ]
+        },
+        {
+            "question": "Un ciclista aumenta su velocidad de 5 m/s a 15 m/s en 5 segundos. ¿Cuál es su aceleración promedio?",
+            "explanation": "La aceleración promedio es el cambio de velocidad dividido entre el tiempo: (15 - 5) ÷ 5 = 2 m/s².",
+            "hint": "Resta las velocidades y divide entre el tiempo.",
+            "tags": [
+                "español",
+                "física"
+            ],
+            "answers": [
+                {
+                    "answer": "1 m/s²"
+                },
+                {
+                    "answer": "2 m/s²",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "3 m/s²"
+                },
+                {
+                    "answer": "4 m/s²"
+                }
+            ]
+        },
+        {
+            "question": "¿Qué tipo de energía tiene principalmente un objeto que se encuentra a cierta altura sobre el suelo?",
+            "explanation": "Un objeto situado a cierta altura posee energía potencial gravitatoria debido a su posición.",
+            "hint": "Relaciona la energía con la posición vertical del objeto.",
+            "tags": [
+                "español",
+                "energía"
+            ],
+            "answers": [
+                {
+                    "answer": "Energía potencial gravitatoria",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "Energía sonora"
+                },
+                {
+                    "answer": "Energía luminosa"
+                },
+                {
+                    "answer": "Energía química exclusivamente"
+                }
+            ]
+        },
+        {
+            "question": "En un circuito eléctrico sencillo, ¿qué elemento proporciona la diferencia de potencial necesaria para impulsar la corriente?",
+            "explanation": "Una pila o batería proporciona una diferencia de potencial que puede impulsar corriente en un circuito cerrado.",
+            "hint": "Piensa en el componente que almacena y proporciona energía eléctrica.",
+            "tags": [
+                "español",
+                "electricidad"
+            ],
+            "answers": [
+                {
+                    "answer": "La pila",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "El interruptor abierto"
+                },
+                {
+                    "answer": "El cable únicamente"
+                },
+                {
+                    "answer": "La resistencia únicamente"
+                }
+            ]
+        },
+        {
+            "question": "Una lámpara utiliza 60 W durante 5 horas. ¿Cuánta energía consume en términos de watt-hora?",
+            "explanation": "La energía se calcula multiplicando potencia por tiempo: 60 W × 5 h = 300 Wh.",
+            "hint": "Multiplica los watts por las horas de funcionamiento.",
+            "tags": [
+                "español",
+                "energía"
+            ],
+            "answers": [
+                {
+                    "answer": "120 Wh"
+                },
+                {
+                    "answer": "240 Wh"
+                },
+                {
+                    "answer": "300 Wh",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "360 Wh"
+                }
+            ]
+        },
+        {
+            "question": "Una investigación compara el crecimiento de dos plantas. Ambas reciben la misma cantidad de agua y luz, pero una recibe fertilizante. ¿Cuál es la variable independiente?",
+            "explanation": "La variable independiente es el factor que el investigador modifica deliberadamente: la aplicación de fertilizante.",
+            "hint": "Identifica qué condición cambia entre los dos grupos.",
+            "tags": [
+                "español",
+                "método científico"
+            ],
+            "answers": [
+                {
+                    "answer": "La cantidad de luz"
+                },
+                {
+                    "answer": "La cantidad de agua"
+                },
+                {
+                    "answer": "El fertilizante",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "El crecimiento observado"
+                }
+            ]
+        },
+        {
+            "question": "En un experimento, un grupo de control no recibe el tratamiento que se está estudiando. ¿Cuál es su función principal?",
+            "explanation": "El grupo de control sirve como referencia para comparar los resultados obtenidos con el tratamiento.",
+            "hint": "Piensa en qué grupo permite establecer una comparación.",
+            "tags": [
+                "español",
+                "método científico"
+            ],
+            "answers": [
+                {
+                    "answer": "Servir como referencia para comparar resultados",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "Garantizar que la hipótesis sea correcta"
+                },
+                {
+                    "answer": "Eliminar todos los errores"
+                },
+                {
+                    "answer": "Producir automáticamente los resultados"
+                }
+            ]
+        },
+        {
+            "question": "Un artículo afirma: 'Después de instalar ciclovías, aumentó el número de personas que usan bicicleta'. ¿Qué información adicional ayudaría a evaluar mejor la afirmación?",
+            "explanation": "Comparar datos de uso de bicicleta antes y después, considerando periodos equivalentes, proporciona evidencia más sólida sobre el cambio.",
+            "hint": "Busca datos que permitan comparar la situación antes y después.",
+            "tags": [
+                "español",
+                "pensamiento crítico"
+            ],
+            "answers": [
+                {
+                    "answer": "Datos sobre el uso de bicicletas antes y después de instalar las ciclovías",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "El color de las bicicletas"
+                },
+                {
+                    "answer": "El nombre del alcalde"
+                },
+                {
+                    "answer": "La marca de los cascos"
+                }
+            ]
+        },
+        {
+            "question": "Un texto señala que dormir adecuadamente ayuda a mantener la atención durante el día. ¿Cuál es la idea principal?",
+            "explanation": "La afirmación establece una relación entre dormir adecuadamente y mantener una buena atención.",
+            "hint": "Identifica la relación principal entre el sueño y la atención.",
+            "tags": [
+                "español",
+                "comprensión lectora"
+            ],
+            "answers": [
+                {
+                    "answer": "Dormir adecuadamente puede favorecer la atención.",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "Dormir siempre elimina todos los problemas."
+                },
+                {
+                    "answer": "La atención no depende de ningún factor."
+                },
+                {
+                    "answer": "Dormir menos siempre mejora el rendimiento."
+                }
+            ]
+        },
+        {
+            "question": "Lee: 'El parque recibió más visitantes durante el fin de semana porque se organizó un festival'. ¿Qué relación de causa y efecto aparece?",
+            "explanation": "El festival se presenta como la causa del aumento de visitantes durante el fin de semana.",
+            "hint": "Busca qué hecho explica el aumento de visitantes.",
+            "tags": [
+                "español",
+                "comprensión lectora"
+            ],
+            "answers": [
+                {
+                    "answer": "El aumento de visitantes provocó el festival."
+                },
+                {
+                    "answer": "El festival contribuyó al aumento de visitantes.",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "El parque cerró durante el festival."
+                },
+                {
+                    "answer": "Los visitantes cancelaron el festival."
+                }
+            ]
+        },
+        {
+            "question": "Una encuesta indica que 120 de 200 estudiantes prefieren transporte público para llegar a la escuela. ¿Qué porcentaje representa?",
+            "explanation": "120 ÷ 200 = 0.60, que equivale al 60%.",
+            "hint": "Convierte 120/200 en porcentaje.",
+            "tags": [
+                "español",
+                "estadística"
+            ],
+            "answers": [
+                {
+                    "answer": "40%"
+                },
+                {
+                    "answer": "50%"
+                },
+                {
+                    "answer": "60%",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "70%"
+                }
+            ]
+        },
+        {
+            "question": "Una gráfica muestra que una escuela recicló 80 kg en enero, 100 kg en febrero y 120 kg en marzo. ¿Cuál fue el aumento total entre enero y marzo?",
+            "explanation": "La cantidad pasó de 80 kg a 120 kg, por lo que aumentó 40 kg.",
+            "hint": "Resta el valor de enero al valor de marzo.",
+            "tags": [
+                "español",
+                "gráficas"
+            ],
+            "answers": [
+                {
+                    "answer": "20 kg"
+                },
+                {
+                    "answer": "30 kg"
+                },
+                {
+                    "answer": "40 kg",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "50 kg"
+                }
+            ]
+        },
+        {
+            "question": "Un municipio registra 1,200 toneladas de residuos al mes. Si logra reducirlos en 25%, ¿cuántas toneladas producirá después de la reducción?",
+            "explanation": "El 25% de 1,200 es 300. Al restarlo quedan 900 toneladas.",
+            "hint": "Calcula primero cuánto representa el 25%.",
+            "tags": [
+                "español",
+                "porcentajes"
+            ],
+            "answers": [
+                {
+                    "answer": "800 toneladas"
+                },
+                {
+                    "answer": "850 toneladas"
+                },
+                {
+                    "answer": "900 toneladas",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "950 toneladas"
+                }
+            ]
+        },
+        {
+            "question": "Una persona deposita $2,000 en una cuenta que aumenta su saldo en 5% durante un periodo. Si el aumento es exactamente del 5%, ¿cuánto dinero representa ese incremento?",
+            "explanation": "El 5% de $2,000 es $100.",
+            "hint": "Multiplica 2,000 por 0.05.",
+            "tags": [
+                "español",
+                "porcentajes"
+            ],
+            "answers": [
+                {
+                    "answer": "$50"
+                },
+                {
+                    "answer": "$100",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "$150"
+                },
+                {
+                    "answer": "$200"
+                }
+            ]
+        },
+        {
+            "question": "Una escuela tiene 600 estudiantes. El 40% participa en actividades deportivas y el 25% participa en actividades artísticas. Si los grupos no se superponen, ¿cuántos estudiantes participan en alguna de las dos actividades?",
+            "explanation": "El 40% de 600 son 240 y el 25% son 150. Al no superponerse, se suman: 240 + 150 = 390.",
+            "hint": "Calcula ambos porcentajes y después súmalos.",
+            "tags": [
+                "español",
+                "porcentajes"
+            ],
+            "answers": [
+                {
+                    "answer": "300"
+                },
+                {
+                    "answer": "350"
+                },
+                {
+                    "answer": "390",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "450"
+                }
+            ]
+        },
+        {
+            "question": "Un laboratorio mide la temperatura de una sustancia cada 5 minutos. Los valores son 20 °C, 24 °C, 28 °C, 32 °C y 36 °C. ¿Qué patrón se observa?",
+            "explanation": "La temperatura aumenta 4 °C entre cada medición.",
+            "hint": "Calcula la diferencia entre mediciones consecutivas.",
+            "tags": [
+                "español",
+                "patrones"
+            ],
+            "answers": [
+                {
+                    "answer": "Aumenta 2 °C cada vez."
+                },
+                {
+                    "answer": "Aumenta 4 °C cada vez.",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "Disminuye 4 °C cada vez."
+                },
+                {
+                    "answer": "Permanece constante."
+                }
+            ]
+        },
+        {
+            "question": "Una comunidad instala paneles solares para generar electricidad. ¿Qué recurso energético aprovechan directamente?",
+            "explanation": "Los paneles solares convierten la radiación del Sol en energía eléctrica.",
+            "hint": "Identifica la fuente de energía que llega desde el Sol.",
+            "tags": [
+                "español",
+                "energía"
+            ],
+            "answers": [
+                {
+                    "answer": "Radiación solar",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "Movimiento de las mareas"
+                },
+                {
+                    "answer": "Calor del interior de la Tierra"
+                },
+                {
+                    "answer": "Combustión de carbón"
+                }
+            ]
+        },
+        {
+            "question": "En una cadena alimentaria, el pasto es comido por un conejo y el conejo es comido por un zorro. ¿Qué organismo es el consumidor primario?",
+            "explanation": "El conejo se alimenta directamente del productor, el pasto, por lo que es el consumidor primario.",
+            "hint": "Busca al organismo que come directamente al productor.",
+            "tags": [
+                "español",
+                "ecología"
+            ],
+            "answers": [
+                {
+                    "answer": "El pasto"
+                },
+                {
+                    "answer": "El conejo",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "El zorro"
+                },
+                {
+                    "answer": "El suelo"
+                }
+            ]
+        },
+        {
+            "question": "Una población de peces disminuye después de que una fábrica vierte contaminantes en un río. ¿Cuál es una posible explicación científica?",
+            "explanation": "Los contaminantes pueden alterar la calidad del agua y afectar la supervivencia de los peces.",
+            "hint": "Relaciona la contaminación del agua con las condiciones necesarias para los peces.",
+            "tags": [
+                "español",
+                "ecología"
+            ],
+            "answers": [
+                {
+                    "answer": "Los contaminantes pueden afectar las condiciones necesarias para la vida de los peces.",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "Los contaminantes siempre aumentan el alimento de los peces."
+                },
+                {
+                    "answer": "Los peces dejan de necesitar agua."
+                },
+                {
+                    "answer": "La contaminación garantiza que aumente la población."
+                }
+            ]
+        },
+        {
+            "question": "Una estudiante afirma que una moneda cae más rápido que una hoja de papel porque pesa más. ¿Qué prueba permitiría investigar esta explicación de manera sencilla?",
+            "explanation": "Comparar la caída de una hoja extendida y de la misma hoja hecha una bola permite observar el efecto de la resistencia del aire manteniendo la masa del papel.",
+            "hint": "Busca una prueba que cambie principalmente la forma y no la cantidad de papel.",
+            "tags": [
+                "español",
+                "método científico"
+            ],
+            "answers": [
+                {
+                    "answer": "Comparar una hoja extendida con la misma hoja hecha una bola.",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "Usar hojas de diferentes colores."
+                },
+                {
+                    "answer": "Medir únicamente el tamaño de la moneda."
+                },
+                {
+                    "answer": "Cambiar el lugar cada vez sin registrar resultados."
+                }
+            ]
+        },
+        {
+            "question": "Un estudiante encuentra dos artículos con datos diferentes sobre el mismo tema. ¿Cuál es una estrategia adecuada para evaluar la información?",
+            "explanation": "Comparar las fuentes, revisar quién las publicó, sus datos y la evidencia que presentan ayuda a evaluar su confiabilidad.",
+            "hint": "No basta con elegir la fuente que coincide con lo que ya piensas.",
+            "tags": [
+                "español",
+                "pensamiento crítico"
+            ],
+            "answers": [
+                {
+                    "answer": "Elegir automáticamente el artículo más largo."
+                },
+                {
+                    "answer": "Comparar las fuentes y revisar la evidencia que presentan.",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "Aceptar el artículo que tenga más imágenes."
+                },
+                {
+                    "answer": "Ignorar los datos de ambos artículos."
+                }
+            ]
+        },
+        {
+            "question": "Una encuesta pregunta a 1,000 estudiantes sobre su actividad favorita. 350 prefieren practicar deportes. ¿Qué proporción de los estudiantes representa esta cantidad?",
+            "explanation": "350 de 1,000 equivale a 350/1000 = 0.35, es decir, 35%.",
+            "hint": "Divide 350 entre 1,000 y convierte el resultado a porcentaje.",
+            "tags": [
+                "español",
+                "estadística"
+            ],
+            "answers": [
+                {
+                    "answer": "25%"
+                },
+                {
+                    "answer": "30%"
+                },
+                {
+                    "answer": "35%",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "40%"
+                }
+            ]
+        },
+        {
+            "question": "Un precio baja de $900 a $720. ¿Cuál fue el porcentaje de descuento?",
+            "explanation": "La reducción fue de $180. Como 180 ÷ 900 = 0.20, el descuento fue del 20%.",
+            "hint": "Calcula primero cuánto disminuyó el precio y compáralo con el precio original.",
+            "tags": [
+                "español",
+                "porcentajes"
+            ],
+            "answers": [
+                {
+                    "answer": "15%"
+                },
+                {
+                    "answer": "20%",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "25%"
+                },
+                {
+                    "answer": "30%"
+                }
+            ]
+        },
+        {
+            "question": "Un grupo de estudiantes quiere saber si escuchar música mientras estudia afecta su desempeño. ¿Cuál sería una variable dependiente apropiada?",
+            "explanation": "La variable dependiente es el resultado que se mide. En este caso, puede ser la puntuación obtenida en una prueba.",
+            "hint": "Identifica qué resultado se mediría para determinar el posible efecto.",
+            "tags": [
+                "español",
+                "investigación"
+            ],
+            "answers": [
+                {
+                    "answer": "Si escucha música"
+                },
+                {
+                    "answer": "La puntuación obtenida en una prueba",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "El nombre del estudiante"
+                },
+                {
+                    "answer": "El color del salón"
+                }
+            ]
+        },
+        {
+            "question": "Un informe indica que una ciudad pasó de 50 a 65 espacios públicos con áreas verdes. ¿Cuántos espacios nuevos se incorporaron?",
+            "explanation": "La diferencia es 65 - 50 = 15 espacios nuevos.",
+            "hint": "Resta la cantidad inicial de la cantidad final.",
+            "tags": [
+                "español",
+                "análisis de datos"
+            ],
+            "answers": [
+                {
+                    "answer": "10"
+                },
+                {
+                    "answer": "12"
+                },
+                {
+                    "answer": "15",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "20"
+                }
+            ]
+        },
+        {
+            "question": "Una estudiante lee un texto que presenta primero un problema y después varias posibles soluciones. ¿Cómo está organizada principalmente la información?",
+            "explanation": "El texto utiliza una estructura de problema y solución porque presenta una situación problemática y después alternativas para resolverla.",
+            "hint": "Observa la relación entre el problema inicial y las propuestas posteriores.",
+            "tags": [
+                "español",
+                "comprensión lectora"
+            ],
+            "answers": [
+                {
+                    "answer": "Problema y solución",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "Orden alfabético"
+                },
+                {
+                    "answer": "Descripción de personajes"
+                },
+                {
+                    "answer": "Comparación de fechas"
+                }
+            ]
+        },
+        {
+            "question": "Una comunidad consume 4,500 kWh de electricidad al mes y consigue reducir el consumo en 300 kWh. ¿Qué porcentaje del consumo original redujo?",
+            "explanation": "300 ÷ 4,500 = 0.0666..., aproximadamente 6.67%.",
+            "hint": "Divide la reducción entre el consumo original y multiplica por 100.",
+            "tags": [
+                "español",
+                "porcentajes"
+            ],
+            "answers": [
+                {
+                    "answer": "5%"
+                },
+                {
+                    "answer": "6.67% aproximadamente",
+                    "isCorrect": true
+                },
+                {
+                    "answer": "10%"
+                },
+                {
+                    "answer": "15%"
+                }
+            ]
+        }
+    ]
+}

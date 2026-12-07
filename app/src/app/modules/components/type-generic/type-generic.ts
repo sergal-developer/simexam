@@ -1,8 +1,9 @@
-import { ChangeDetectionStrategy, Component, EventEmitter, Input, OnChanges, OnInit, Output, SimpleChanges, ViewEncapsulation, } from '@angular/core';
+import { Component, EventEmitter, Input, OnInit, Output, ViewEncapsulation } from '@angular/core';
 import { FormArray, FormBuilder, FormControl, FormGroup, Validators } from '@angular/forms';
 import { TranslateService } from '@ngx-translate/core';
 import { icons } from 'lucide';
-import { AnswerDTO, AttemptDTO, getAnswerDTO, getQuestionDTO, normalizeQuestionaryDTO, QuestionaryDTO, QuestionDTO } from 'src/app/shared/data/entities/dtos';
+import { LuIcons } from 'src/app/shared/data/constants/constants';
+import { AnswerDTO, getAnswerDTO, getQuestionDTO, normalizeQuestionaryDTO, QuestionaryDTO, QuestionDTO } from 'src/app/shared/data/entities/dtos';
 import { UIMainStates, UITypeStatus } from 'src/app/shared/data/entities/dtos/ui.dto';
 import { QuizType } from 'src/app/shared/data/enumerables/enumerables';
 import { DigitRange, Generator, MathOperators, MathQuestion } from 'src/app/shared/data/utils/generator.services';
@@ -24,38 +25,7 @@ export class TypeGenericComponent implements OnInit {
 
   //#region INTERNAL
   index = 0;
-  luIcon = {
-    settings: icons.SlidersHorizontal,
-    left: icons.ChevronLeft,
-    right: icons.ChevronRight,
-    register: icons.UserPlus,
-    back: icons.ArrowLeft,
-    save: icons.SaveAll,
-    trash: icons.Trash,
-
-    counter: icons.TableProperties,
-    question: icons.Asterisk,
-    questionCorrect: icons.CircleCheck,
-    answer: icons.MessageCircleReply,
-    explanation: icons.MessageSquareWarning,
-    hint: icons.Info,
-    time: icons.Timer,
-    answers: icons.ListTodo,
-    addAnswers: icons.MessageCirclePlus,
-    check: icons.Check,
-
-    operationPlus: icons.Plus,
-    operationMinus: icons.Minus,
-    operationDivide: icons.Divide,
-    operationMultiplication: icons.X,
-
-    trivia: icons.ListTodo,
-    simple: icons.PlayingCards,
-    trueFalse: icons.Drama,
-    popularity: icons.Vote,
-    mathQuest: icons.Brain,
-    reading: icons.BookOpenText,
-  };
+  public luIcon = LuIcons;
 
   formQuestion: FormGroup = new FormGroup({
     question: new FormControl('', Validators.required),

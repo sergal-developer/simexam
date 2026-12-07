@@ -1,12 +1,12 @@
 import { AfterContentInit, Component, EventEmitter, OnInit, Output, QueryList, ViewChildren, ViewEncapsulation, } from '@angular/core';
-import { FormBuilder, FormControl, FormGroup, Validators } from '@angular/forms';
+import { FormControl, FormGroup, Validators } from '@angular/forms';
 import { TranslateService } from '@ngx-translate/core';
 import { icons } from "lucide";
 import { MorphIconComponent } from 'src/app/shared/components/morph-icon/morph-icon.component';
+import { LuIcons } from 'src/app/shared/data/constants/constants';
 import { SettingsDTO, UserDTO } from 'src/app/shared/data/entities/dtos';
 import { UxUtils } from 'src/app/shared/data/utils/uxUtils';
 import { CommonServices } from 'src/app/shared/services/common.services';
-import { DatabaseService } from 'src/app/shared/services/database/sql.database.service';
 import { AppStateStore } from 'src/app/shared/services/global.store.service';
 import { UiServices } from 'src/app/shared/services/ui.services';
 import { v4 as uuidv4 } from 'uuid';
@@ -72,14 +72,7 @@ export class RegisterComponent implements OnInit, AfterContentInit {
 
   uxUtils = new UxUtils();
 
-  luIcon = {
-    language: icons.Globe,
-    username: icons.CircleUserRound,
-    avatar: icons.Crown,
-    left: icons.ChevronLeft,
-    right: icons.ChevronRight,
-    login: icons.LogIn
-  }
+  public luIcon = LuIcons;
   currentLanguage = '';
 
 

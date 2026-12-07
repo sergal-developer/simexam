@@ -1,10 +1,11 @@
 import { HttpClient } from '@angular/common/http';
 import { Injectable } from '@angular/core';
 import { Router } from '@angular/router';
-import { AnswerDTO, AttemptDTO, getNewAttemptDTO, getPermissionsDTO, getSettingsDTO, LogDTO, normalizeAttemptDTO, normalizeQuestionaryDTO, queryAttemptDTO, queryQuestionaryDTO, QuestionaryDTO, QuestionDTO, SettingsDTO, ThemeDTO, ThemePropertiesDTO, UserDTO } from '../data/entities/dtos';
+import { AnswerDTO, AttemptDTO, CatalogDTO, getNewAttemptDTO, getPermissionsDTO, getSettingsDTO, LogDTO, normalizeAttemptDTO, normalizeQuestionaryDTO, queryAttemptDTO, queryQuestionaryDTO, QuestionaryDTO, QuestionDTO, SettingsDTO, TemplateFileDTO, ThemeDTO, ThemePropertiesDTO, UserDTO } from '../data/entities/dtos';
 import { AttemptState, QuizType } from '../data/enumerables/enumerables';
 import { TransformData } from '../data/utils/transformData';
 import { DatabaseService } from './database/sql.database.service';
+import { Utils } from '../data/utils/utils';
 
 @Injectable()
 export class CommonServices {
@@ -12,10 +13,16 @@ export class CommonServices {
   availableLangs = [{ name: 'English', value: 'en' }, { name: 'Español', value: 'es' }];
   currentLang = '';
 
+  // private readonly resourcesUrl =
+  //   'https://sergal-developer.github.io/simexam/assets/';
+
   private readonly resourcesUrl =
-    'https://sergal-developer.github.io/simexam/assets/';
+    'http://localhost:4401/assets/';
+
+
 
   transform = new TransformData();
+  utils = new Utils();
 
   constructor(
     private _http: HttpClient,
@@ -197,6 +204,43 @@ export class CommonServices {
   }
   //#endregion ATTEMPTS
 
+  //#region CATALOGS
+  async getAllTemplates(): Promise<TemplateFileDTO[]> {
+    let response: TemplateFileDTO[] = [];
+    const data = await this.getManifetFiles();
+    let listFilesAvailable = data && data.files ? data.files : [];
+    response = listFilesAvailable.filter(x => x.isEmpty == false);
+    return response;
+  }
+
+  async getAllCatalogs(): Promise<CatalogDTO[]> {
+    let response: CatalogDTO[] = [];
+    const data = await this.getManifetFiles();
+    let listFilesAvailable = data && data.files ? data.files : [];
+    listFilesAvailable = listFilesAvailable.map(x => {
+      x._name = x.name.replace('.json', '').replaceAll('-', ' ');
+      return x;
+    });
+    listFilesAvailable = listFilesAvailable.filter(x => x.isEmpty == false);
+    const listFilesFiltered = JSON.parse(JSON.stringify(listFilesAvailable));
+    response = this.utils.groupBy(listFilesFiltered, 'type', 'category')
+    console.log('response: ', response);
+    return response;
+  }
+
+  async getAllStats(): Promise<CatalogDTO[]> {
+    let response: CatalogDTO[] = [];
+    const data = await this.getManifetFiles();
+    let listFilesAvailable = data && data.files ? data.files : [];
+    listFilesAvailable = listFilesAvailable.map(x => {
+      x._name = x.name.replace('.json', '').replaceAll('-', ' ');
+      return x;
+    });
+    listFilesAvailable = listFilesAvailable.filter(x => x.isEmpty == false);
+    const listFilesFiltered = JSON.parse(JSON.stringify(listFilesAvailable));
+    console.log('listFilesFiltered: ', listFilesFiltered);
+    return response;
+  }
   /*
   //#region QUIZ
   async getAllQuizs(): Promise<QuizDTO[]> {
@@ -689,6 +733,26 @@ export class CommonServices {
   async getFileExternal(path): Promise<any> {
     const url = `${this.resourcesUrl}${path}`;
     return this._http.get(url).toPromise();
+  }
+
+  async importFileExternal(file: TemplateFileDTO, template: QuestionaryDTO): Promise<QuestionaryDTO> {
+    if (file) {
+      template.type = QuizType[file.type];
+      const _template = normalizeQuestionaryDTO((template as QuestionaryDTO));
+      return await this.saveQuestionary(_template);
+    }
+    return null;
+  }
+
+  async updateFileExternalToLocal(file: TemplateFileDTO, template: QuestionaryDTO): Promise<QuestionaryDTO> {
+    if (file) {
+      let oldQuestionary = await this.getQuestionaryById(file.questionaryId);
+      template.type = QuizType[file.type];
+      const _template = normalizeQuestionaryDTO((template as QuestionaryDTO));
+      oldQuestionary = { ...oldQuestionary, ..._template };
+      return await this.saveQuestionary(oldQuestionary);
+    }
+    return null;
   }
   //#endregion EXTERNAL DATA
 
