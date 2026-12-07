@@ -1,11 +1,11 @@
 {
-    "title": "Matemáticas — Álgebra para Secundaria",
+    "version": "20261201.01",
+    "title": "Matemáticas — Álgebra",
     "time": 90,
     "tags": [
         "español",
         "matemáticas",
         "álgebra",
-        "secundaria",
         "evaluación"
     ],
     "questionsCount": 50,
