@@ -23,6 +23,7 @@ export class CommonServices {
 
   transform = new TransformData();
   utils = new Utils();
+  DEFAULT_SPLIT_NUM = 10;
 
   constructor(
     private _http: HttpClient,
@@ -180,6 +181,81 @@ export class CommonServices {
 
     // SAVE DATA
     return await this.saveAttempt(rawAttempt);
+  }
+
+  async createNewAttemptLevels(questionaryId: number, userId: number, shuffle: boolean = true,): Promise<{ level: number, attempt: AttemptDTO, error?: any }[]> {
+    const questionarie = await this.getQuestionaryById(questionaryId);
+    if (!questionarie) {
+      return null;
+    }
+
+    const results: { level: number, attempt: AttemptDTO, error: any }[] = [];
+    // create new atempt in for
+    const questionsSplitted = this.splitQuestions((questionarie.questions as QuestionDTO[]));
+    console.log('questionsSplitted: ', questionsSplitted);
+    if (questionsSplitted.length) {
+      for (let counter = 0; counter <= questionsSplitted.length - 1; counter++) {
+        try {
+          const newAttempt = { ...questionarie };
+          newAttempt.questions = questionsSplitted[counter].data;
+          newAttempt.questionsCount = newAttempt.questions.length;
+
+          const rawAttempt = getNewAttemptDTO(newAttempt, userId);
+
+          // SHUFFLE questions and answers
+          const suffleTypes = [QuizType.trivia, QuizType['true-false'], QuizType.simple, QuizType.popularity];
+          if (suffleTypes.includes(questionarie.type)) {
+            if (shuffle) {
+              let _questions = (rawAttempt.questions as QuestionDTO[]);
+              _questions = _questions.map(question => {
+                question.answers = question.answers && question.answers.length ? this.transform.shuffleArray((question.answers as AnswerDTO[])) : [];
+                question.answers = question.answers.filter(ans => ans.answer != '');
+                return question;
+              })
+              rawAttempt.questions = this.transform.shuffleArray((_questions));
+              rawAttempt.questions = rawAttempt.questions.filter(question => question.question != '');
+            }
+          }
+
+          // SAVE DATA
+          const savedAttempt = await this.saveAttempt(rawAttempt);
+
+          results.push({
+            level: counter,
+            attempt: savedAttempt,
+            error: null
+          });
+
+        } catch (error) {
+          results.push({
+            level: counter,
+            attempt: null,
+            error: error
+          });
+        }
+      }
+    }
+
+    return results;
+  }
+
+  private splitQuestions(questions: QuestionDTO[]): { level: number, data: QuestionDTO[] }[] {
+    const levels = questions.length != 0 ? Math.ceil(questions.length / this.DEFAULT_SPLIT_NUM) : 0;
+    let result = [];
+    if (levels) {
+      for (let i = 0; i < levels; i++) {
+        result.push({
+          level: result.length + 1,
+          data: questions.slice(i, i + this.DEFAULT_SPLIT_NUM)
+        });
+      }
+    } else {
+      result = [{
+        level: 1,
+        data: questions
+      }];
+    }
+    return result;
   }
 
   async saveAttempt(data: AttemptDTO): Promise<AttemptDTO> {

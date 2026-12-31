@@ -40,12 +40,13 @@ export class MainboardComponent implements OnInit, AfterViewInit {
   listCatalogs: CatalogDTO[] = [];
   currentQuestionnaire: QuestionaryDTO = null;
   listAttempts: AttemptDTO[] = [];
-  uxView: '-view-1' | '-view-2' | '-view-3' | '-view-4' = '-view-1';
+  uxView: '-view-1' | '-view-2' | '-view-3' | '-view-4' | '-view-5' = '-view-1';
   uxContentView = [
     { name: 'activity', view: '-view-1', title: 'Actividad' },
     { name: 'catalog', view: '-view-2', title: 'Catalogo' },
     { name: 'details', view: '-view-3', title: 'Detalles' },
     { name: 'stats', view: '-view-4', title: 'Estadisticas' },
+    { name: 'settings', view: '-view-5', title: 'Configuración' },
   ];
   uxContentCurrent = { name: 'activity', view: '-view-1', title: 'Actividad' };
   uxContentIndex = 0;
@@ -60,6 +61,7 @@ export class MainboardComponent implements OnInit, AfterViewInit {
   uxUtils = new UxUtils();
   utils = new Utils();
   listRevealAnimation = '';
+  DEFAULT_LEVELS = 10;
 
   constructor(private commonServices: CommonServices,
     private uiServices: UiServices,
@@ -100,6 +102,11 @@ export class MainboardComponent implements OnInit, AfterViewInit {
   async getAttempts(quiz: QuestionaryDTO) {
     const attempts = await this.commonServices.getAttemptByQuestionaryId(quiz.questionaryId);
     this.listAttempts = attempts && attempts.length ? attempts : [];
+  }
+
+  async createLevelsQuestionary(quiz: QuestionaryDTO) {
+    const attempts = await this.commonServices.createNewAttemptLevels(quiz.questionaryId, this.profile.userId, true);
+    console.log('attempts created: ', attempts);
   }
 
   async createattempt() {
@@ -159,6 +166,7 @@ export class MainboardComponent implements OnInit, AfterViewInit {
         const found = validList.filter(y => y.file == x.name);
         const quizLocal = found.length >= 1 ? found[0] : null;
         x.installed = false;
+        x._showDetails = false;
 
         if (quizLocal) {
           x.installed = true;
@@ -205,6 +213,8 @@ export class MainboardComponent implements OnInit, AfterViewInit {
       questionary = await this.commonServices.importFileExternal(file, _response);
     }
     console.log('questionary: ', questionary);
+    await this.createLevelsQuestionary(questionary);
+
     this.uiServices.showLoader(false);
   }
   //#endregion DATA
@@ -291,7 +301,7 @@ export class MainboardComponent implements OnInit, AfterViewInit {
     this.commonServices.navigate('settings');
   }
 
-  async showView(name: 'activity' | 'catalog' | 'stats' | 'details', after?: Function) {
+  async showView(name: 'activity' | 'catalog' | 'stats' | 'details' | 'settings', after?: Function) {
     this.listRevealAnimation = '';
     const newIndex = this.uxContentView.findIndex(form => form.name == name);
     this.uxContentCurrent = this.uxContentView[newIndex];
@@ -301,7 +311,7 @@ export class MainboardComponent implements OnInit, AfterViewInit {
     this.listRevealAnimation = 'list-reveal --reveal-bottom';
     await this.uxUtils.wait(1500);
     this.valueChange(this.uxContentCurrent.name);
-    console.log('this.uxContentCurrent: ', this.uxContentCurrent);
+    // console.log('this.uxContentCurrent: ', this.uxContentCurrent);
 
     if (after) { after() }
   }
@@ -331,6 +341,24 @@ export class MainboardComponent implements OnInit, AfterViewInit {
     this.loadStats();
   }
 
+  viewSettings() {
+    this.showView('settings');
+    // this.loadStats();
+  }
+
+  detailsCard(template: TemplateFileDTO) {
+    console.log('template: ', template);
+    this.resetTemplates();
+    template._showDetails = true;
+    // this.showDetailsQuiz(template.questionary)
+  }
+
+  private resetTemplates() {
+    this.listCatalogs.map(catalog => {
+      catalog.content._showDetails = false;
+    });
+  }
+
   actionCard(template: TemplateFileDTO) {
 
     if (!template.installed && !template.update) {
@@ -344,6 +372,11 @@ export class MainboardComponent implements OnInit, AfterViewInit {
     if (template.installed && !template.update) {
       this.showDetailsQuiz(template.questionary)
     }
+
+  }
+
+  onChangeUI(event: any) {
+    console.log('event: ', event);
 
   }
 

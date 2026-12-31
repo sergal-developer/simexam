@@ -1017,6 +1017,22 @@ $badge-states: (
             width: 100%;
         }
     }
+
+    &.details {
+
+        .__tags,
+        .__properties {
+            display: flex;
+        }
+    }
+
+    &.collapsed {
+
+        .__tags,
+        .__properties {
+            display: none;
+        }
+    }
 }
 
 .flash-card {

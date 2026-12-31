@@ -29,6 +29,7 @@ export class ModuleComponent implements OnInit, AfterViewInit {
   uisubstate = '';
   screenwidth = 0;
   screenheight = 0;
+  currentView = '';
 
   public luIcon = LuIcons;
   uxUtils = new UxUtils();
@@ -56,6 +57,7 @@ export class ModuleComponent implements OnInit, AfterViewInit {
         await this.uxUtils.wait(500);
         this.uistate = `__${this.screen}`;
         this.uisubstate = '';
+        this.getCurrentView();
       }
     });
   }
@@ -67,6 +69,33 @@ export class ModuleComponent implements OnInit, AfterViewInit {
 
   async ngAfterViewInit() {
     this.getPropsDevice();
+  }
+
+  getCurrentView() {
+
+    let views = {
+      [ScreenEnum.register]: '-view-1',
+      [ScreenEnum.dashboard]: '-view-2',
+      [ScreenEnum.settings]: '-view-3',
+      [ScreenEnum.quizcreate]: '-view-4',
+      [ScreenEnum.quizedit]: '-view-5',
+      [ScreenEnum.attemptevalue]: '-view-6',
+      [ScreenEnum.attemptreview]: '-view-7',
+      [ScreenEnum.quizselection]: '-view-8',
+      [ScreenEnum.dbclient]: '-view-9',
+    }
+
+    const view = views[this.screen];
+    this.currentView = view;
+
+    console.log('state: ', {
+      screen: this.screen,
+      type: this.type,
+      submodule: this.submodule,
+      uistate: this.uistate,
+      uisubstate: this.uisubstate,
+      currentView: this.currentView
+    });
   }
 
   async loadDatabaseStructure() {
@@ -110,6 +139,7 @@ export class ModuleComponent implements OnInit, AfterViewInit {
 
   onChangeUI(event) {
     this.uisubstate = event.value;
+    this.getCurrentView();
   }
 
   applyCurrentTheme(setting: SettingsDTO) {

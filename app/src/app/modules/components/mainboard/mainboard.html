@@ -26,7 +26,7 @@
         <!-- MAIN SCREEN SLIDER -->
         <div id="quiz-list-screen-slider"
             class="arrange --justify-left --align-start --padding-top-0 --padding-bottom-0 --height-90-vh screen-slider">
-            <div class="screen-slider-container -count-5 {{ uxView }}">
+            <div class="screen-slider-container -count-6 {{ uxView }}">
 
                 <!-- SCREEN ACTIVITY -->
                 <div class="screen-slider-view">
@@ -82,7 +82,8 @@
 
                                     <ng-container *ngFor="let data of catalog.content">
                                         <div class="quiz-card _{{data.type}} list-reveal-initial {{ listRevealAnimation }}"
-                                            (click)="actionCard(data)">
+                                            (click)="detailsCard(data)"
+                                            [ngClass]="{'details': data._showDetails, 'collapsed': !data._showDetails }">
                                             <div class="qc-icon">
                                                 <lu-icon [icon]="luIcon.mathQuest"
                                                     *ngIf="data.type == 'math-quest'"></lu-icon>
@@ -100,7 +101,7 @@
                                                 <div class="-title -title-size-140">
                                                     {{ data.title }}
                                                 </div>
-                                                <div class="arrange --row --gap-linked --align-center">
+                                                <div class="arrange --row --gap-linked --align-center __properties">
                                                     <div class="_accent color">
                                                         {{ 'Levels' }}:
                                                     </div>
@@ -114,14 +115,14 @@
                                                     <div class="badge inverted common small">
                                                         {{ data.questionsCount }}</div>
                                                 </div>
-                                                <div class="arrange --row --gap-joined --align-center">
+                                                <div class="arrange --row --gap-joined --align-center __tags">
                                                     <div class="_accent color">
                                                         {{ 'Tags' }}:
                                                     </div>
                                                     <div class="badge inverted small" *ngFor="let tag of data.tags">
                                                         {{ tag }}</div>
                                                 </div>
-                                                <div class="arrange --row --gap-joined --align-center">
+                                                <div class="arrange --row --gap-joined --align-center __version">
                                                     <div class="_accent color">
                                                         {{ 'Version' }}:
                                                     </div>
@@ -150,7 +151,6 @@
                                 </ng-container>
 
                             </div>
-                            <!-- </div> -->
                         </div>
                     </ng-container>
                 </div>
@@ -327,6 +327,17 @@
                     </ng-container>
                 </div>
 
+                <!-- SCREEN SETTINGS -->
+                <div class="screen-slider-view">
+                    <ng-container *ngIf="uxView == '-view-5'">
+                        <div
+                            class="arrange --column --justify-between --padding-group --padding-top-0 --padding-bottom-120">
+                            <settings class=" _screen screen_settings" (onChange)="onChangeUI($event)">
+                            </settings>
+                        </div>
+                    </ng-container>
+                </div>
+
             </div>
         </div>
 
@@ -356,10 +367,15 @@
                     <div class="element-text">{{ 'Stats' }}</div>
                 </div>
 
-                <div class="element" (click)="gotoSettings()">
-                    <!-- <div class="element-text">{{ 'header_settings' | translate }}</div> -->
+                <div class="element" [ngClass]="{'active': uxView == '-view-5' }" (click)="viewSettings()">
                     <lu-icon [icon]="luIcon.settings"></lu-icon>
+                    <div class="element-text">{{ 'header_settings' | translate }}</div>
                 </div>
+
+                <!-- <div class="element" (click)="gotoSettings()">
+                    <div class="element-text">{{ 'header_settings' | translate }}</div>
+                    <lu-icon [icon]="luIcon.settings"></lu-icon>
+                </div> -->
             </div>
         </div>
     </div>

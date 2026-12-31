@@ -23,6 +23,7 @@ export interface TemplateFileDTO {
   version: string,
   questionaryId?: number;
   questionary?: QuestionaryDTO;
+  _showDetails: boolean;
 }
 
 export interface QuestionaryDTO {

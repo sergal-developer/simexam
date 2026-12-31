@@ -5,16 +5,7 @@
 
 <ng-container *ngIf="loadingGlobalData">
     <div class="arrange --full-screen screen-slider glass glass-no-border {{ uistate }} {{ uisubstate }}">
-        <div class="screen-slider-container -count-10" [ngClass]="{
-            '-view-1': screen === _screen.register,
-            '-view-2': screen === _screen.dashboard,
-            '-view-3': screen === _screen.settings,
-            '-view-4': screen === _screen.quizcreate,
-            '-view-5': screen === _screen.quizedit,
-            '-view-6': screen === _screen.attemptevalue,
-            '-view-7': screen === _screen.attemptreview,
-            '-view-8': screen === _screen.quizselection,
-            '-view-9': screen === _screen.dbclient }">
+        <div class="screen-slider-container -count-10 {{ currentView }}">
 
             <div class="screen-slider-view">
                 <register class="_screen screen_register" *ngIf="screen === _screen.register"
